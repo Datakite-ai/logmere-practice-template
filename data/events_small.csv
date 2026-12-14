@@ -1,0 +1,21 @@
+ts,host,kind,user_name,source,message
+2026-11-22T00:00:04Z,vpn01,accepted,l.berg,203.0.113.16,Accepted password for l.berg from 203.0.113.16 port 46250 ssh2
+2026-11-22T00:00:06Z,web02,other,j.okafor,203.0.113.144,Disconnected from user j.okafor 203.0.113.144 port 46766
+2026-11-22T00:00:12Z,mail01,other,a.tanaka,192.0.2.205,Disconnected from user a.tanaka 192.0.2.205 port 49354
+2026-11-22T00:00:13Z,mail01,failed,d.lopez,198.51.100.144,Failed password for d.lopez from 198.51.100.144 port 47743 ssh2
+2026-11-22T00:00:15Z,mail01,other,t.silva,203.0.113.89,Disconnected from user t.silva 203.0.113.89 port 57582
+2026-11-22T00:00:16Z,web01,failed,m.lopez,192.0.2.60,Failed password for m.lopez from 192.0.2.60 port 53170 ssh2
+2026-11-22T00:00:23Z,web03,failed,k.berg,198.51.100.51,Failed password for k.berg from 198.51.100.51 port 58567 ssh2
+2026-11-22T00:00:29Z,web01,accepted,k.lopez,203.0.113.192,Accepted publickey for k.lopez from 203.0.113.192 port 45367 ssh2
+2026-11-22T00:00:30Z,web01,failed,d.berg,203.0.113.211,Failed password for d.berg from 203.0.113.211 port 45816 ssh2
+2026-11-22T00:00:32Z,web03,accepted,a.iyer,203.0.113.171,Accepted publickey for a.iyer from 203.0.113.171 port 56762 ssh2
+2026-11-22T00:00:39Z,web03,accepted,p.berg,198.51.100.231,Accepted publickey for p.berg from 198.51.100.231 port 40549 ssh2
+2026-11-22T00:00:40Z,web03,failed,m.tanaka,192.0.2.28,Failed password for m.tanaka from 192.0.2.28 port 43195 ssh2
+2026-11-22T00:00:41Z,web01,failed,p.khan,192.0.2.237,Failed password for p.khan from 192.0.2.237 port 59248 ssh2
+2026-11-22T00:00:44Z,mail01,other,d.silva,198.51.100.39,Disconnected from user d.silva 198.51.100.39 port 45398
+2026-11-22T00:00:50Z,db01,accepted,k.lopez,203.0.113.1,Accepted password for k.lopez from 203.0.113.1 port 53332 ssh2
+2026-11-22T00:00:51Z,web03,other,k.lopez,192.0.2.71,Disconnected from user k.lopez 192.0.2.71 port 46094
+2026-11-22T00:00:53Z,web03,accepted,s.khan,203.0.113.135,Accepted publickey for s.khan from 203.0.113.135 port 54369 ssh2
+2026-11-22T00:00:57Z,web01,other,t.okafor,192.0.2.167,Disconnected from user t.okafor 192.0.2.167 port 55338
+2026-11-22T00:00:58Z,web03,accepted,d.lopez,192.0.2.232,Accepted password for d.lopez from 192.0.2.232 port 50508 ssh2
+2026-11-22T00:01:00Z,web02,failed,s.lopez,198.51.100.159,Failed password for s.lopez from 198.51.100.159 port 50293 ssh2

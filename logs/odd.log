@@ -1,0 +1,5 @@
+2026-11-28T11:00:02Z web01 sshd[4201]: Failed password for j.smith from 203.0.113.7 port 51102 ssh2
+2026-11-28T11:00:09Z web01 sshd[4201]: Failed password for j.smith from 203.0.113.7 port 51104 ssh2
+2026-11-28T11:00:15Z web02 sshd[3340]: Accepted publickey for a.khan from 192.0.2.44 port 50140 ssh2
+2026-11-28T11:00:21Z web01 sshd[4203]: Failed password for j.smith from
+2026-11-28T11:00:30Z web01 sshd[4203]: Failed password for j.smith from 203.0.113.7 port 51110 ssh2

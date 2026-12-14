@@ -1,0 +1,60 @@
+diff --git a/logmere_parser/parser.py b/logmere_parser/parser.py
+index dd5b0ef..aee36b8 100644
+--- a/logmere_parser/parser.py
++++ b/logmere_parser/parser.py
+@@ -89,7 +89,10 @@ def summarize(path: Path, alert_threshold: int = 5) -> str:
+         if not line or line.startswith("#"):
+             skipped += 1
+             continue
+-        events.append(parse_line(line))
++        try:
++            events.append(parse_line(line))
++        except (ValueError, IndexError):
++            continue
+     if not events:
+         return f"No events in {path}"
+ 
+@@ -98,13 +101,13 @@ def summarize(path: Path, alert_threshold: int = 5) -> str:
+     other = 0
+     by_source: dict[str, int] = {}
+     by_host: dict[str, int] = {}
+-    for e in events:
+-        by_host[e.host] = by_host.get(e.host, 0) + 1
+-        if e.kind is Kind.FAILED:
++    for event in events:
++        by_host[event.host] = by_host.get(event.host, 0) + 1
++        if event.kind is Kind.FAILED:
+             failed += 1
+-            if e.source:
+-                by_source[e.source] = by_source.get(e.source, 0) + 1
+-        elif e.kind is Kind.ACCEPTED:
++            if event.source:
++                by_source[event.source] = by_source.get(event.source, 0) + 1
++        elif event.kind is Kind.ACCEPTED:
+             accepted += 1
+         else:
+             other += 1
+@@ -125,9 +128,9 @@ def summarize(path: Path, alert_threshold: int = 5) -> str:
+     out.append("")
+     out.append("Failed logins by source:")
+     ranked = sorted(by_source.items(), key=lambda item: (-item[1], item[0]))
+-    for source, n in ranked:
+-        flag = f"  ALERT ({alert_threshold} or more)" if n >= alert_threshold else ""
+-        out.append(f"  {source:<15} {n:>3}{flag}")
++    for source, count in ranked:
++        flag = f"  ALERT (over {alert_threshold})" if count > alert_threshold else ""
++        out.append(f"  {source:<15} {count:>3}{flag}")
+     if not ranked:
+         out.append("  none")
+     return "\n".join(out)
+diff --git a/tests/test_parser.py b/tests/test_parser.py
+index 0ac9bc4..9793670 100644
+--- a/tests/test_parser.py
++++ b/tests/test_parser.py
+@@ -57,5 +57,5 @@ def test_count_failed_logins_per_source() -> None:
+ def test_summarize_flags_busy_source() -> None:
+     text = summarize(LOGS / "sample.log")
+     assert "Events:  14 (9 failed, 3 accepted, 2 other)" in text
+-    assert "203.0.113.7       6  ALERT (5 or more)" in text
++    assert "203.0.113.7       6  ALERT (over 5)" in text
+     assert "198.51.100.23     2" in text

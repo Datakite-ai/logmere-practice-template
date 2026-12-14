@@ -1,0 +1,501 @@
+id,ts,host,kind,user_name,source,message
+171381,2026-11-28T00:00:04Z,vpn01,accepted,p.khan,198.51.100.125,Accepted publickey for p.khan from 198.51.100.125 port 46501 ssh2
+171439,2026-11-28T00:02:42Z,db01,failed,p.okafor,198.51.100.251,Failed password for p.okafor from 198.51.100.251 port 50726 ssh2
+171497,2026-11-28T00:05:07Z,web02,failed,p.okafor,192.0.2.234,Failed password for p.okafor from 192.0.2.234 port 50287 ssh2
+171555,2026-11-28T00:07:37Z,web03,accepted,j.lopez,198.51.100.166,Accepted publickey for j.lopez from 198.51.100.166 port 59961 ssh2
+171613,2026-11-28T00:11:00Z,web02,failed,r.tanaka,192.0.2.30,Failed password for r.tanaka from 192.0.2.30 port 57895 ssh2
+171671,2026-11-28T00:13:32Z,web02,other,k.lopez,192.0.2.56,Disconnected from user k.lopez 192.0.2.56 port 53710
+171729,2026-11-28T00:16:16Z,web01,failed,t.okafor,192.0.2.176,Failed password for t.okafor from 192.0.2.176 port 45323 ssh2
+171787,2026-11-28T00:19:11Z,mail01,failed,p.okafor,203.0.113.90,Failed password for p.okafor from 203.0.113.90 port 41823 ssh2
+171845,2026-11-28T00:21:33Z,mail01,accepted,j.lopez,203.0.113.202,Accepted publickey for j.lopez from 203.0.113.202 port 41735 ssh2
+171903,2026-11-28T00:24:34Z,mail01,failed,p.khan,192.0.2.122,Failed password for p.khan from 192.0.2.122 port 50231 ssh2
+171961,2026-11-28T00:26:58Z,web03,failed,d.nunez,203.0.113.139,Failed password for d.nunez from 203.0.113.139 port 41607 ssh2
+172019,2026-11-28T00:30:26Z,vpn01,accepted,d.nunez,198.51.100.21,Accepted password for d.nunez from 198.51.100.21 port 54869 ssh2
+172077,2026-11-28T00:33:03Z,mail01,accepted,p.lopez,203.0.113.75,Accepted password for p.lopez from 203.0.113.75 port 46015 ssh2
+172135,2026-11-28T00:35:33Z,vpn01,failed,d.silva,203.0.113.99,Failed password for d.silva from 203.0.113.99 port 55537 ssh2
+172193,2026-11-28T00:38:10Z,web01,accepted,r.nunez,203.0.113.227,Accepted publickey for r.nunez from 203.0.113.227 port 43447 ssh2
+172251,2026-11-28T00:41:31Z,mail01,accepted,d.silva,203.0.113.9,Accepted publickey for d.silva from 203.0.113.9 port 48625 ssh2
+172309,2026-11-28T00:44:16Z,vpn01,accepted,d.berg,203.0.113.71,Accepted password for d.berg from 203.0.113.71 port 42324 ssh2
+172367,2026-11-28T00:47:41Z,vpn01,accepted,a.khan,192.0.2.136,Accepted publickey for a.khan from 192.0.2.136 port 42426 ssh2
+172425,2026-11-28T00:51:09Z,web02,accepted,l.berg,198.51.100.191,Accepted publickey for l.berg from 198.51.100.191 port 49653 ssh2
+172483,2026-11-28T00:55:10Z,vpn01,failed,l.lopez,203.0.113.39,Failed password for l.lopez from 203.0.113.39 port 45445 ssh2
+172541,2026-11-28T00:57:45Z,db01,accepted,k.nunez,198.51.100.202,Accepted publickey for k.nunez from 198.51.100.202 port 43809 ssh2
+172599,2026-11-28T01:01:22Z,db01,other,d.lopez,198.51.100.65,Disconnected from user d.lopez 198.51.100.65 port 48213
+172657,2026-11-28T01:04:29Z,web01,failed,d.nunez,198.51.100.132,Failed password for d.nunez from 198.51.100.132 port 54732 ssh2
+172715,2026-11-28T01:07:24Z,web01,other,s.lopez,192.0.2.153,Disconnected from user s.lopez 192.0.2.153 port 46414
+172773,2026-11-28T01:10:17Z,mail01,accepted,s.lopez,192.0.2.19,Accepted password for s.lopez from 192.0.2.19 port 53251 ssh2
+172831,2026-11-28T01:13:03Z,web01,other,d.lopez,198.51.100.158,Disconnected from user d.lopez 198.51.100.158 port 40659
+172889,2026-11-28T01:16:18Z,web02,accepted,a.khan,192.0.2.91,Accepted password for a.khan from 192.0.2.91 port 51464 ssh2
+172947,2026-11-28T01:19:55Z,db01,accepted,s.khan,203.0.113.143,Accepted publickey for s.khan from 203.0.113.143 port 42105 ssh2
+173005,2026-11-28T01:22:38Z,web03,failed,k.lopez,203.0.113.150,Failed password for k.lopez from 203.0.113.150 port 54618 ssh2
+173063,2026-11-28T01:25:50Z,web01,accepted,m.lopez,203.0.113.191,Accepted publickey for m.lopez from 203.0.113.191 port 53786 ssh2
+173121,2026-11-28T01:28:47Z,vpn01,accepted,r.nunez,203.0.113.246,Accepted password for r.nunez from 203.0.113.246 port 58131 ssh2
+173179,2026-11-28T01:32:21Z,db01,accepted,l.berg,192.0.2.8,Accepted password for l.berg from 192.0.2.8 port 54953 ssh2
+173237,2026-11-28T01:35:44Z,web03,accepted,a.silva,203.0.113.71,Accepted publickey for a.silva from 203.0.113.71 port 52017 ssh2
+173295,2026-11-28T01:38:44Z,vpn01,accepted,l.tanaka,198.51.100.170,Accepted publickey for l.tanaka from 198.51.100.170 port 42570 ssh2
+173353,2026-11-28T01:41:49Z,web02,failed,p.tanaka,198.51.100.104,Failed password for p.tanaka from 198.51.100.104 port 50227 ssh2
+173411,2026-11-28T01:45:09Z,web01,accepted,p.khan,192.0.2.73,Accepted password for p.khan from 192.0.2.73 port 59649 ssh2
+173469,2026-11-28T01:47:10Z,mail01,other,d.lopez,203.0.113.34,Disconnected from user d.lopez 203.0.113.34 port 56902
+173527,2026-11-28T01:50:15Z,web01,accepted,d.silva,198.51.100.179,Accepted password for d.silva from 198.51.100.179 port 53846 ssh2
+173585,2026-11-28T01:52:31Z,web02,accepted,p.lopez,203.0.113.111,Accepted publickey for p.lopez from 203.0.113.111 port 46574 ssh2
+173643,2026-11-28T01:55:33Z,mail01,accepted,a.silva,198.51.100.78,Accepted password for a.silva from 198.51.100.78 port 47390 ssh2
+173701,2026-11-28T01:57:53Z,mail01,failed,s.berg,203.0.113.233,Failed password for s.berg from 203.0.113.233 port 49060 ssh2
+173759,2026-11-28T02:01:06Z,web03,failed,m.lopez,198.51.100.43,Failed password for m.lopez from 198.51.100.43 port 48415 ssh2
+173817,2026-11-28T02:04:51Z,mail01,other,m.lopez,203.0.113.115,Disconnected from user m.lopez 203.0.113.115 port 41389
+173875,2026-11-28T02:07:18Z,web03,other,m.tanaka,203.0.113.229,Disconnected from user m.tanaka 203.0.113.229 port 46287
+173933,2026-11-28T02:10:17Z,vpn01,other,a.khan,192.0.2.87,Disconnected from user a.khan 192.0.2.87 port 50951
+173991,2026-11-28T02:12:34Z,web01,accepted,s.khan,192.0.2.90,Accepted password for s.khan from 192.0.2.90 port 56098 ssh2
+174049,2026-11-28T02:15:12Z,web03,accepted,a.nunez,198.51.100.29,Accepted password for a.nunez from 198.51.100.29 port 55645 ssh2
+174107,2026-11-28T02:18:09Z,mail01,failed,r.khan,203.0.113.205,Failed password for r.khan from 203.0.113.205 port 43670 ssh2
+174165,2026-11-28T02:21:35Z,db01,failed,s.lopez,192.0.2.108,Failed password for s.lopez from 192.0.2.108 port 40800 ssh2
+174223,2026-11-28T02:24:38Z,db01,accepted,p.berg,203.0.113.28,Accepted password for p.berg from 203.0.113.28 port 42377 ssh2
+174281,2026-11-28T02:27:50Z,mail01,failed,s.iyer,203.0.113.169,Failed password for s.iyer from 203.0.113.169 port 58632 ssh2
+174339,2026-11-28T02:31:13Z,vpn01,accepted,j.lopez,203.0.113.124,Accepted password for j.lopez from 203.0.113.124 port 51940 ssh2
+174382,2026-11-28T02:33:14,mail01,other,a.tanaka,198.51.100.248,Disconnected from user a.tanaka 198.51.100.248 port 43630
+174397,2026-11-28T02:34:32Z,web03,accepted,l.lopez,203.0.113.237,Accepted publickey for l.lopez from 203.0.113.237 port 44489 ssh2
+174455,2026-11-28T02:37:28Z,vpn01,other,k.iyer,203.0.113.200,Disconnected from user k.iyer 203.0.113.200 port 53572
+174513,2026-11-28T02:40:28Z,vpn01,accepted,l.berg,198.51.100.105,Accepted publickey for l.berg from 198.51.100.105 port 54387 ssh2
+174571,2026-11-28T02:42:59Z,mail01,accepted,r.khan,192.0.2.146,Accepted publickey for r.khan from 192.0.2.146 port 54692 ssh2
+174629,2026-11-28T02:45:52Z,web03,accepted,l.tanaka,198.51.100.206,Accepted publickey for l.tanaka from 198.51.100.206 port 40792 ssh2
+174687,2026-11-28T02:48:56Z,vpn01,accepted,a.silva,198.51.100.200,Accepted publickey for a.silva from 198.51.100.200 port 47782 ssh2
+174745,2026-11-28T02:51:55Z,db01,other,s.khan,203.0.113.65,Disconnected from user s.khan 203.0.113.65 port 48901
+174803,2026-11-28T02:54:33Z,mail01,accepted,j.silva,198.51.100.210,Accepted password for j.silva from 198.51.100.210 port 56132 ssh2
+174861,2026-11-28T02:57:18Z,web03,accepted,r.nunez,192.0.2.52,Accepted publickey for r.nunez from 192.0.2.52 port 54851 ssh2
+174919,2026-11-28T03:00:33Z,db01,accepted,k.iyer,198.51.100.189,Accepted password for k.iyer from 198.51.100.189 port 47590 ssh2
+174977,2026-11-28T03:03:25Z,db01,failed,k.lopez,203.0.113.4,Failed password for k.lopez from 203.0.113.4 port 47466 ssh2
+175035,2026-11-28T03:05:18Z,web02,accepted,j.silva,198.51.100.24,Accepted publickey for j.silva from 198.51.100.24 port 42573 ssh2
+175093,2026-11-28T03:08:16Z,web02,accepted,t.berg,198.51.100.145,Accepted publickey for t.berg from 198.51.100.145 port 53370 ssh2
+175151,2026-11-28T03:11:30Z,web03,accepted,p.okafor,192.0.2.153,Accepted password for p.okafor from 192.0.2.153 port 51719 ssh2
+175209,2026-11-28T03:14:23Z,web03,accepted,t.silva,192.0.2.237,Accepted password for t.silva from 192.0.2.237 port 51818 ssh2
+175267,2026-11-28T03:16:28Z,db01,failed,s.berg,203.0.113.92,Failed password for s.berg from 203.0.113.92 port 59654 ssh2
+175325,2026-11-28T03:19:16Z,web03,failed,s.silva,192.0.2.125,Failed password for s.silva from 192.0.2.125 port 48462 ssh2
+175383,2026-11-28T03:22:38Z,web01,accepted,s.iyer,192.0.2.156,Accepted publickey for s.iyer from 192.0.2.156 port 42999 ssh2
+175441,2026-11-28T03:26:00Z,db01,accepted,d.berg,198.51.100.67,Accepted publickey for d.berg from 198.51.100.67 port 46999 ssh2
+175499,2026-11-28T03:29:34Z,vpn01,failed,s.berg,192.0.2.243,Failed password for s.berg from 192.0.2.243 port 49317 ssh2
+175557,2026-11-28T03:32:36Z,web03,other,s.khan,192.0.2.122,Disconnected from user s.khan 192.0.2.122 port 51396
+175615,2026-11-28T03:35:27Z,mail01,failed,j.silva,203.0.113.109,Failed password for j.silva from 203.0.113.109 port 54819 ssh2
+175673,2026-11-28T03:38:03Z,web03,accepted,j.lopez,198.51.100.250,Accepted password for j.lopez from 198.51.100.250 port 52504 ssh2
+175731,2026-11-28T03:41:17Z,mail01,failed,d.berg,198.51.100.91,Failed password for d.berg from 198.51.100.91 port 58431 ssh2
+175789,2026-11-28T03:44:16Z,db01,failed,s.lopez,203.0.113.201,Failed password for s.lopez from 203.0.113.201 port 54802 ssh2
+175847,2026-11-28T03:47:19Z,mail01,failed,admin,203.0.113.96,Failed password for admin from 203.0.113.96 port 41899 ssh2
+175905,2026-11-28T03:49:46Z,web02,failed,p.okafor,192.0.2.139,Failed password for p.okafor from 192.0.2.139 port 42634 ssh2
+175963,2026-11-28T03:53:01Z,vpn01,accepted,s.berg,192.0.2.182,Accepted publickey for s.berg from 192.0.2.182 port 46274 ssh2
+176021,2026-11-28T03:55:54Z,web03,accepted,t.okafor,203.0.113.243,Accepted publickey for t.okafor from 203.0.113.243 port 45969 ssh2
+176079,2026-11-28T03:58:37Z,db01,failed,s.berg,198.51.100.190,Failed password for s.berg from 198.51.100.190 port 51372 ssh2
+176137,2026-11-28T04:01:17Z,mail01,accepted,a.silva,203.0.113.143,Accepted publickey for a.silva from 203.0.113.143 port 59470 ssh2
+176195,2026-11-28T04:04:24Z,web03,accepted,t.berg,203.0.113.183,Accepted password for t.berg from 203.0.113.183 port 43603 ssh2
+176253,2026-11-28T04:07:00Z,web01,accepted,k.berg,192.0.2.215,Accepted publickey for k.berg from 192.0.2.215 port 59852 ssh2
+176311,2026-11-28T04:09:50Z,web01,failed,j.okafor,192.0.2.205,Failed password for j.okafor from 192.0.2.205 port 58425 ssh2
+176369,2026-11-28T04:13:03Z,web01,accepted,k.iyer,203.0.113.231,Accepted publickey for k.iyer from 203.0.113.231 port 58665 ssh2
+176427,2026-11-28T04:15:34Z,web02,other,p.lopez,198.51.100.238,Disconnected from user p.lopez 198.51.100.238 port 45549
+176485,2026-11-28T04:18:18Z,vpn01,other,k.lopez,203.0.113.230,Disconnected from user k.lopez 203.0.113.230 port 41710
+176543,2026-11-28T04:22:06Z,web02,failed,r.tanaka,198.51.100.50,Failed password for r.tanaka from 198.51.100.50 port 53845 ssh2
+176601,2026-11-28T04:24:54Z,web01,accepted,a.khan,203.0.113.195,Accepted publickey for a.khan from 203.0.113.195 port 40355 ssh2
+176659,2026-11-28T04:28:19Z,web03,accepted,l.lopez,198.51.100.193,Accepted publickey for l.lopez from 198.51.100.193 port 53608 ssh2
+176717,2026-11-28T04:31:21Z,web02,accepted,d.silva,192.0.2.245,Accepted publickey for d.silva from 192.0.2.245 port 47851 ssh2
+176775,2026-11-28T04:33:54Z,web03,failed,k.nunez,192.0.2.45,Failed password for k.nunez from 192.0.2.45 port 47187 ssh2
+176833,2026-11-28T04:36:51Z,vpn01,accepted,p.tanaka,203.0.113.189,Accepted publickey for p.tanaka from 203.0.113.189 port 54640 ssh2
+176891,2026-11-28T04:39:35Z,web03,other,p.okafor,192.0.2.231,Disconnected from user p.okafor 192.0.2.231 port 42655
+176949,2026-11-28T04:41:51Z,vpn01,accepted,s.berg,198.51.100.109,Accepted publickey for s.berg from 198.51.100.109 port 54288 ssh2
+177007,2026-11-28T04:44:32Z,web02,accepted,d.nunez,198.51.100.23,Accepted password for d.nunez from 198.51.100.23 port 58950 ssh2
+177065,2026-11-28T04:47:23Z,web02,failed,a.nunez,198.51.100.179,Failed password for a.nunez from 198.51.100.179 port 41270 ssh2
+177123,2026-11-28T04:50:12Z,db01,accepted,m.tanaka,198.51.100.109,Accepted publickey for m.tanaka from 198.51.100.109 port 54471 ssh2
+177181,2026-11-28T04:53:19Z,db01,accepted,t.silva,192.0.2.172,Accepted publickey for t.silva from 192.0.2.172 port 41072 ssh2
+177239,2026-11-28T04:56:28Z,web03,accepted,l.berg,198.51.100.126,Accepted publickey for l.berg from 198.51.100.126 port 59205 ssh2
+177297,2026-11-28T04:59:49Z,vpn01,accepted,a.iyer,192.0.2.35,Accepted publickey for a.iyer from 192.0.2.35 port 49484 ssh2
+177355,2026-11-28T05:02:33Z,web02,other,j.okafor,192.0.2.154,Disconnected from user j.okafor 192.0.2.154 port 42120
+177382,2026-11-28T05:04:19Z,,failed,l.lopez,198.51.100.120,Failed password for l.lopez from 198.51.100.120 port 49850 ssh2
+177413,2026-11-28T05:06:13Z,db01,accepted,t.silva,192.0.2.56,Accepted publickey for t.silva from 192.0.2.56 port 51834 ssh2
+177471,2026-11-28T05:08:37Z,web03,accepted,r.nunez,203.0.113.145,Accepted password for r.nunez from 203.0.113.145 port 41265 ssh2
+177529,2026-11-28T05:11:25Z,web02,other,a.silva,192.0.2.77,Disconnected from user a.silva 192.0.2.77 port 42633
+177587,2026-11-28T05:13:41Z,web03,accepted,a.tanaka,203.0.113.6,Accepted publickey for a.tanaka from 203.0.113.6 port 47782 ssh2
+177645,2026-11-28T05:16:15Z,web03,accepted,m.tanaka,192.0.2.242,Accepted publickey for m.tanaka from 192.0.2.242 port 41099 ssh2
+177703,2026-11-28T05:19:38Z,web01,accepted,l.lopez,198.51.100.48,Accepted publickey for l.lopez from 198.51.100.48 port 53059 ssh2
+177761,2026-11-28T05:23:20Z,db01,accepted,p.tanaka,203.0.113.180,Accepted publickey for p.tanaka from 203.0.113.180 port 55975 ssh2
+177819,2026-11-28T05:26:14Z,web01,accepted,r.iyer,198.51.100.194,Accepted publickey for r.iyer from 198.51.100.194 port 52846 ssh2
+177877,2026-11-28T05:28:54Z,web02,failed,l.tanaka,198.51.100.29,Failed password for l.tanaka from 198.51.100.29 port 55353 ssh2
+177935,2026-11-28T05:31:43Z,web01,failed,p.okafor,198.51.100.234,Failed password for p.okafor from 198.51.100.234 port 42957 ssh2
+177993,2026-11-28T05:34:18Z,vpn01,other,k.nunez,203.0.113.144,Disconnected from user k.nunez 203.0.113.144 port 58945
+178051,2026-11-28T05:37:08Z,db01,accepted,s.silva,192.0.2.47,Accepted publickey for s.silva from 192.0.2.47 port 49309 ssh2
+178109,2026-11-28T05:39:34Z,db01,accepted,d.silva,203.0.113.111,Accepted publickey for d.silva from 203.0.113.111 port 44955 ssh2
+178167,2026-11-28T05:42:15Z,web03,accepted,d.berg,203.0.113.220,Accepted publickey for d.berg from 203.0.113.220 port 46368 ssh2
+178225,2026-11-28T05:45:11Z,db01,other,m.lopez,203.0.113.33,Disconnected from user m.lopez 203.0.113.33 port 59052
+178283,2026-11-28T05:48:01Z,db01,accepted,d.lopez,203.0.113.38,Accepted publickey for d.lopez from 203.0.113.38 port 50132 ssh2
+178341,2026-11-28T05:51:02Z,web01,failed,k.nunez,192.0.2.82,Failed password for k.nunez from 192.0.2.82 port 49907 ssh2
+178399,2026-11-28T05:54:04Z,mail01,failed,t.silva,198.51.100.1,Failed password for t.silva from 198.51.100.1 port 52935 ssh2
+178457,2026-11-28T05:56:53Z,mail01,failed,r.berg,203.0.113.97,Failed password for r.berg from 203.0.113.97 port 59458 ssh2
+178515,2026-11-28T06:00:03Z,web03,failed,r.berg,203.0.113.45,Failed password for r.berg from 203.0.113.45 port 41572 ssh2
+178573,2026-11-28T06:02:40Z,db01,failed,d.berg,198.51.100.1,Failed password for d.berg from 198.51.100.1 port 44457 ssh2
+178631,2026-11-28T06:05:40Z,mail01,failed,j.okafor,198.51.100.23,Failed password for j.okafor from 198.51.100.23 port 59893 ssh2
+178689,2026-11-28T06:09:22Z,db01,other,a.khan,203.0.113.193,Disconnected from user a.khan 203.0.113.193 port 56851
+178747,2026-11-28T06:12:34Z,mail01,accepted,r.nunez,192.0.2.157,Accepted password for r.nunez from 192.0.2.157 port 58645 ssh2
+178805,2026-11-28T06:15:32Z,web02,other,k.berg,198.51.100.219,Disconnected from user k.berg 198.51.100.219 port 51410
+178863,2026-11-28T06:18:28Z,web01,failed,d.nunez,198.51.100.101,Failed password for d.nunez from 198.51.100.101 port 42274 ssh2
+178921,2026-11-28T06:21:44Z,web03,accepted,l.lopez,203.0.113.158,Accepted password for l.lopez from 203.0.113.158 port 42157 ssh2
+178979,2026-11-28T06:25:00Z,web01,failed,k.iyer,198.51.100.224,Failed password for k.iyer from 198.51.100.224 port 43017 ssh2
+179037,2026-11-28T06:27:24Z,vpn01,accepted,d.nunez,198.51.100.181,Accepted publickey for d.nunez from 198.51.100.181 port 54548 ssh2
+179095,2026-11-28T06:30:11Z,db01,accepted,r.khan,198.51.100.125,Accepted publickey for r.khan from 198.51.100.125 port 47052 ssh2
+179153,2026-11-28T06:33:20Z,mail01,accepted,l.lopez,198.51.100.156,Accepted password for l.lopez from 198.51.100.156 port 44038 ssh2
+179211,2026-11-28T06:35:55Z,web01,accepted,j.silva,198.51.100.7,Accepted password for j.silva from 198.51.100.7 port 51544 ssh2
+179269,2026-11-28T06:38:43Z,db01,failed,j.lopez,198.51.100.89,Failed password for j.lopez from 198.51.100.89 port 46965 ssh2
+179327,2026-11-28T06:42:00Z,web01,failed,k.berg,203.0.113.244,Failed password for k.berg from 203.0.113.244 port 47866 ssh2
+179385,2026-11-28T06:44:37Z,web02,accepted,s.khan,192.0.2.75,Accepted password for s.khan from 192.0.2.75 port 56927 ssh2
+179443,2026-11-28T06:46:59Z,web03,accepted,s.iyer,203.0.113.18,Accepted publickey for s.iyer from 203.0.113.18 port 59374 ssh2
+179501,2026-11-28T06:50:17Z,web03,accepted,a.silva,192.0.2.178,Accepted password for a.silva from 192.0.2.178 port 59867 ssh2
+179559,2026-11-28T06:52:59Z,web01,failed,m.lopez,198.51.100.16,Failed password for m.lopez from 198.51.100.16 port 44476 ssh2
+179617,2026-11-28T06:55:16Z,vpn01,failed,k.nunez,198.51.100.24,Failed password for k.nunez from 198.51.100.24 port 57579 ssh2
+179675,2026-11-28T06:58:14Z,web02,failed,l.lopez,203.0.113.223,Failed password for l.lopez from 203.0.113.223 port 42651 ssh2
+179733,2026-11-28T07:00:46Z,web02,accepted,l.lopez,203.0.113.87,Accepted publickey for l.lopez from 203.0.113.87 port 41509 ssh2
+179791,2026-11-28T07:03:59Z,web03,accepted,d.berg,192.0.2.117,Accepted publickey for d.berg from 192.0.2.117 port 51202 ssh2
+179849,2026-11-28T07:06:04Z,web01,accepted,s.khan,203.0.113.109,Accepted publickey for s.khan from 203.0.113.109 port 50058 ssh2
+179907,2026-11-28T07:09:29Z,db01,accepted,r.khan,198.51.100.213,Accepted password for r.khan from 198.51.100.213 port 55522 ssh2
+179965,2026-11-28T07:12:13Z,vpn01,failed,oracle,198.51.100.231,Failed password for oracle from 198.51.100.231 port 55536 ssh2
+180023,2026-11-28T07:15:23Z,web03,failed,p.lopez,192.0.2.152,Failed password for p.lopez from 192.0.2.152 port 44952 ssh2
+180081,2026-11-28T07:18:11Z,mail01,failed,d.lopez,192.0.2.240,Failed password for d.lopez from 192.0.2.240 port 44588 ssh2
+180139,2026-11-28T07:20:54Z,web03,other,r.iyer,192.0.2.94,Disconnected from user r.iyer 192.0.2.94 port 57243
+180197,2026-11-28T07:24:30Z,web01,accepted,t.berg,203.0.113.164,Accepted publickey for t.berg from 203.0.113.164 port 55121 ssh2
+180255,2026-11-28T07:26:57Z,mail01,other,d.nunez,203.0.113.183,Disconnected from user d.nunez 203.0.113.183 port 53365
+180313,2026-11-28T07:30:05Z,web01,accepted,s.lopez,192.0.2.19,Accepted password for s.lopez from 192.0.2.19 port 49307 ssh2
+180371,2026-11-28T07:33:14Z,db01,failed,d.berg,192.0.2.179,Failed password for d.berg from 192.0.2.179 port 43404 ssh2
+180382,2026-11-28T07:33:40Z,web02,login,a.nunez,203.0.113.132,Disconnected from user a.nunez 203.0.113.132 port 53252
+180429,2026-11-28T07:35:51Z,web01,failed,m.tanaka,192.0.2.106,Failed password for m.tanaka from 192.0.2.106 port 53856 ssh2
+180487,2026-11-28T07:38:50Z,web02,accepted,r.khan,198.51.100.192,Accepted publickey for r.khan from 198.51.100.192 port 56776 ssh2
+180545,2026-11-28T07:41:27Z,web01,accepted,s.silva,203.0.113.55,Accepted password for s.silva from 203.0.113.55 port 43496 ssh2
+180603,2026-11-28T07:44:09Z,mail01,accepted,j.okafor,192.0.2.144,Accepted publickey for j.okafor from 192.0.2.144 port 46040 ssh2
+180661,2026-11-28T07:46:21Z,web01,accepted,a.tanaka,198.51.100.50,Accepted password for a.tanaka from 198.51.100.50 port 56766 ssh2
+180719,2026-11-28T07:49:26Z,web02,failed,s.lopez,198.51.100.238,Failed password for s.lopez from 198.51.100.238 port 57885 ssh2
+180777,2026-11-28T07:52:15Z,db01,failed,j.okafor,192.0.2.219,Failed password for j.okafor from 192.0.2.219 port 47912 ssh2
+180835,2026-11-28T07:55:16Z,web01,failed,a.iyer,203.0.113.253,Failed password for a.iyer from 203.0.113.253 port 44466 ssh2
+180893,2026-11-28T07:57:56Z,mail01,failed,r.khan,203.0.113.113,Failed password for r.khan from 203.0.113.113 port 53514 ssh2
+180951,2026-11-28T08:00:46Z,mail01,failed,k.lopez,198.51.100.68,Failed password for k.lopez from 198.51.100.68 port 40971 ssh2
+181009,2026-11-28T08:03:58Z,vpn01,failed,r.nunez,192.0.2.195,Failed password for r.nunez from 192.0.2.195 port 51727 ssh2
+181067,2026-11-28T08:06:26Z,vpn01,failed,s.berg,198.51.100.115,Failed password for s.berg from 198.51.100.115 port 56029 ssh2
+181125,2026-11-28T08:09:43Z,vpn01,accepted,t.okafor,192.0.2.200,Accepted publickey for t.okafor from 192.0.2.200 port 58408 ssh2
+181183,2026-11-28T08:13:03Z,mail01,accepted,r.tanaka,203.0.113.8,Accepted publickey for r.tanaka from 203.0.113.8 port 54329 ssh2
+181241,2026-11-28T08:16:17Z,db01,accepted,d.nunez,203.0.113.201,Accepted publickey for d.nunez from 203.0.113.201 port 59523 ssh2
+181299,2026-11-28T08:19:02Z,db01,accepted,l.tanaka,203.0.113.108,Accepted password for l.tanaka from 203.0.113.108 port 54174 ssh2
+181357,2026-11-28T08:22:11Z,web03,accepted,p.lopez,203.0.113.113,Accepted publickey for p.lopez from 203.0.113.113 port 45738 ssh2
+181415,2026-11-28T08:25:08Z,db01,accepted,d.silva,203.0.113.72,Accepted publickey for d.silva from 203.0.113.72 port 55509 ssh2
+181473,2026-11-28T08:28:28Z,web01,failed,t.okafor,192.0.2.116,Failed password for t.okafor from 192.0.2.116 port 40155 ssh2
+181531,2026-11-28T08:31:11Z,web03,failed,m.lopez,192.0.2.158,Failed password for m.lopez from 192.0.2.158 port 47103 ssh2
+181589,2026-11-28T08:34:08Z,web02,other,s.lopez,203.0.113.141,Disconnected from user s.lopez 203.0.113.141 port 57902
+181647,2026-11-28T08:36:51Z,vpn01,other,a.iyer,192.0.2.178,Disconnected from user a.iyer 192.0.2.178 port 59159
+181705,2026-11-28T08:40:10Z,db01,failed,p.lopez,203.0.113.183,Failed password for p.lopez from 203.0.113.183 port 57207 ssh2
+181763,2026-11-28T08:42:44Z,vpn01,other,r.berg,192.0.2.136,Disconnected from user r.berg 192.0.2.136 port 55841
+181821,2026-11-28T08:45:29Z,web03,accepted,j.lopez,192.0.2.235,Accepted password for j.lopez from 192.0.2.235 port 42334 ssh2
+181879,2026-11-28T08:48:15Z,web03,other,p.lopez,203.0.113.67,Disconnected from user p.lopez 203.0.113.67 port 40533
+181937,2026-11-28T08:51:23Z,web01,accepted,s.silva,192.0.2.83,Accepted publickey for s.silva from 192.0.2.83 port 58527 ssh2
+181995,2026-11-28T08:54:46Z,web01,other,r.khan,192.0.2.119,Disconnected from user r.khan 192.0.2.119 port 52691
+182053,2026-11-28T08:57:46Z,web02,accepted,r.berg,192.0.2.51,Accepted password for r.berg from 192.0.2.51 port 44122 ssh2
+182111,2026-11-28T09:01:36Z,web03,accepted,j.silva,198.51.100.178,Accepted publickey for j.silva from 198.51.100.178 port 54003 ssh2
+182169,2026-11-28T09:04:32Z,web02,other,d.lopez,192.0.2.22,Disconnected from user d.lopez 192.0.2.22 port 51755
+182227,2026-11-28T09:07:25Z,web03,accepted,k.nunez,198.51.100.146,Accepted publickey for k.nunez from 198.51.100.146 port 47349 ssh2
+182285,2026-11-28T09:10:52Z,web03,failed,j.silva,198.51.100.95,Failed password for j.silva from 198.51.100.95 port 47681 ssh2
+182343,2026-11-28T09:13:58Z,web01,failed,r.khan,203.0.113.12,Failed password for r.khan from 203.0.113.12 port 48088 ssh2
+182401,2026-11-28T09:17:07Z,web02,failed,r.iyer,198.51.100.60,Failed password for r.iyer from 198.51.100.60 port 56110 ssh2
+182459,2026-11-28T09:20:13Z,db01,other,k.lopez,203.0.113.76,Disconnected from user k.lopez 203.0.113.76 port 57335
+182517,2026-11-28T09:23:08Z,web03,failed,a.nunez,198.51.100.37,Failed password for a.nunez from 198.51.100.37 port 58013 ssh2
+182575,2026-11-28T09:25:30Z,web03,failed,r.nunez,192.0.2.232,Failed password for r.nunez from 192.0.2.232 port 48018 ssh2
+182633,2026-11-28T09:27:37Z,web02,other,r.berg,198.51.100.229,Disconnected from user r.berg 198.51.100.229 port 49141
+182691,2026-11-28T09:31:17Z,web03,accepted,r.nunez,203.0.113.162,Accepted publickey for r.nunez from 203.0.113.162 port 52224 ssh2
+182749,2026-11-28T09:34:30Z,db01,accepted,d.berg,203.0.113.66,Accepted password for d.berg from 203.0.113.66 port 42877 ssh2
+182807,2026-11-28T09:36:56Z,db01,failed,r.iyer,198.51.100.54,Failed password for r.iyer from 198.51.100.54 port 42790 ssh2
+182865,2026-11-28T09:40:00Z,mail01,other,k.lopez,203.0.113.26,Disconnected from user k.lopez 203.0.113.26 port 54479
+182923,2026-11-28T09:42:18Z,db01,failed,r.lopez,203.0.113.209,Failed password for r.lopez from 203.0.113.209 port 49114 ssh2
+182981,2026-11-28T09:44:34Z,mail01,failed,test,192.0.2.32,Failed password for test from 192.0.2.32 port 53303 ssh2
+183039,2026-11-28T09:46:52Z,db01,accepted,k.iyer,203.0.113.173,Accepted password for k.iyer from 203.0.113.173 port 53700 ssh2
+183097,2026-11-28T09:49:36Z,web01,other,t.berg,198.51.100.195,Disconnected from user t.berg 198.51.100.195 port 59159
+183155,2026-11-28T09:52:00Z,vpn01,failed,r.khan,203.0.113.171,Failed password for r.khan from 203.0.113.171 port 55179 ssh2
+183213,2026-11-28T09:54:16Z,vpn01,accepted,t.silva,192.0.2.235,Accepted password for t.silva from 192.0.2.235 port 43608 ssh2
+183271,2026-11-28T09:57:32Z,vpn01,accepted,a.nunez,198.51.100.42,Accepted publickey for a.nunez from 198.51.100.42 port 51382 ssh2
+183329,2026-11-28T10:00:09Z,web02,failed,t.berg,192.0.2.198,Failed password for t.berg from 192.0.2.198 port 45282 ssh2
+183384,2026-11-28T10:02:35Z,,accepted,s.iyer,192.0.2.243,Accepted publickey for s.iyer from 192.0.2.243 port 52096 ssh2
+183387,2026-11-28T10:02:44Z,db01,failed,r.iyer,198.51.100.7,Failed password for r.iyer from 198.51.100.7 port 53316 ssh2
+183445,2026-11-28T10:04:55Z,db01,failed,d.silva,192.0.2.235,Failed password for d.silva from 192.0.2.235 port 50185 ssh2
+183503,2026-11-28T10:08:04Z,db01,accepted,p.khan,203.0.113.115,Accepted publickey for p.khan from 203.0.113.115 port 55241 ssh2
+183561,2026-11-28T10:11:15Z,web03,accepted,k.nunez,198.51.100.92,Accepted password for k.nunez from 198.51.100.92 port 56248 ssh2
+183619,2026-11-28T10:13:24Z,vpn01,other,k.lopez,192.0.2.153,Disconnected from user k.lopez 192.0.2.153 port 52613
+183677,2026-11-28T10:17:04Z,mail01,other,a.iyer,192.0.2.110,Disconnected from user a.iyer 192.0.2.110 port 53972
+183735,2026-11-28T10:20:05Z,web03,failed,d.berg,198.51.100.64,Failed password for d.berg from 198.51.100.64 port 56991 ssh2
+183793,2026-11-28T10:22:07Z,web03,failed,a.tanaka,198.51.100.141,Failed password for a.tanaka from 198.51.100.141 port 43388 ssh2
+183851,2026-11-28T10:25:10Z,db01,failed,d.lopez,198.51.100.24,Failed password for d.lopez from 198.51.100.24 port 56202 ssh2
+183909,2026-11-28T10:27:36Z,vpn01,accepted,a.silva,203.0.113.206,Accepted password for a.silva from 203.0.113.206 port 57431 ssh2
+183967,2026-11-28T10:30:42Z,web02,accepted,t.silva,203.0.113.21,Accepted publickey for t.silva from 203.0.113.21 port 55867 ssh2
+184025,2026-11-28T10:33:27Z,mail01,failed,r.berg,203.0.113.16,Failed password for r.berg from 203.0.113.16 port 55670 ssh2
+184083,2026-11-28T10:36:15Z,web03,other,d.berg,203.0.113.18,Disconnected from user d.berg 203.0.113.18 port 59785
+184141,2026-11-28T10:38:59Z,web01,other,p.okafor,192.0.2.189,Disconnected from user p.okafor 192.0.2.189 port 41429
+184199,2026-11-28T10:41:48Z,web03,failed,a.khan,203.0.113.171,Failed password for a.khan from 203.0.113.171 port 51105 ssh2
+184257,2026-11-28T10:44:42Z,web01,accepted,t.okafor,192.0.2.252,Accepted publickey for t.okafor from 192.0.2.252 port 51735 ssh2
+184315,2026-11-28T10:47:20Z,web01,accepted,a.tanaka,192.0.2.203,Accepted publickey for a.tanaka from 192.0.2.203 port 51080 ssh2
+184373,2026-11-28T10:50:21Z,mail01,accepted,s.berg,192.0.2.180,Accepted password for s.berg from 192.0.2.180 port 43483 ssh2
+184431,2026-11-28T10:53:29Z,db01,failed,p.okafor,198.51.100.174,Failed password for p.okafor from 198.51.100.174 port 43354 ssh2
+184489,2026-11-28T10:56:21Z,db01,other,r.nunez,198.51.100.6,Disconnected from user r.nunez 198.51.100.6 port 51507
+184547,2026-11-28T10:58:36Z,web01,accepted,k.berg,192.0.2.241,Accepted publickey for k.berg from 192.0.2.241 port 48952 ssh2
+184605,2026-11-28T11:01:55Z,db01,failed,j.okafor,203.0.113.30,Failed password for j.okafor from 203.0.113.30 port 46714 ssh2
+184663,2026-11-28T11:04:33Z,web03,accepted,p.berg,198.51.100.78,Accepted password for p.berg from 198.51.100.78 port 53293 ssh2
+184721,2026-11-28T11:07:35Z,web03,accepted,a.iyer,203.0.113.46,Accepted publickey for a.iyer from 203.0.113.46 port 52463 ssh2
+184779,2026-11-28T11:10:56Z,mail01,failed,t.berg,198.51.100.86,Failed password for t.berg from 198.51.100.86 port 59127 ssh2
+184837,2026-11-28T11:13:33Z,vpn01,failed,s.berg,203.0.113.114,Failed password for s.berg from 203.0.113.114 port 58088 ssh2
+184895,2026-11-28T11:16:18Z,web02,failed,s.lopez,192.0.2.101,Failed password for s.lopez from 192.0.2.101 port 58631 ssh2
+184953,2026-11-28T11:19:08Z,web02,accepted,a.nunez,198.51.100.140,Accepted password for a.nunez from 198.51.100.140 port 45454 ssh2
+185011,2026-11-28T11:22:22Z,db01,other,t.silva,198.51.100.222,Disconnected from user t.silva 198.51.100.222 port 47917
+185069,2026-11-28T11:25:03Z,db01,accepted,k.iyer,192.0.2.176,Accepted publickey for k.iyer from 192.0.2.176 port 41502 ssh2
+185127,2026-11-28T11:28:08Z,mail01,other,a.iyer,192.0.2.208,Disconnected from user a.iyer 192.0.2.208 port 45492
+185185,2026-11-28T11:31:53Z,web01,accepted,s.iyer,192.0.2.89,Accepted password for s.iyer from 192.0.2.89 port 53441 ssh2
+185243,2026-11-28T11:35:05Z,vpn01,other,k.nunez,198.51.100.60,Disconnected from user k.nunez 198.51.100.60 port 50328
+185301,2026-11-28T11:37:46Z,web01,accepted,m.tanaka,203.0.113.188,Accepted publickey for m.tanaka from 203.0.113.188 port 45773 ssh2
+185359,2026-11-28T11:40:46Z,web03,accepted,p.okafor,203.0.113.204,Accepted publickey for p.okafor from 203.0.113.204 port 51369 ssh2
+185417,2026-11-28T11:43:14Z,web02,failed,a.khan,203.0.113.65,Failed password for a.khan from 203.0.113.65 port 41705 ssh2
+185475,2026-11-28T11:46:03Z,web03,other,s.silva,203.0.113.66,Disconnected from user s.silva 203.0.113.66 port 50339
+185533,2026-11-28T11:49:19Z,vpn01,failed,p.lopez,203.0.113.31,Failed password for p.lopez from 203.0.113.31 port 58516 ssh2
+185591,2026-11-28T11:51:49Z,db01,failed,k.berg,192.0.2.34,Failed password for k.berg from 192.0.2.34 port 54839 ssh2
+185649,2026-11-28T11:54:41Z,vpn01,other,d.berg,192.0.2.126,Disconnected from user d.berg 192.0.2.126 port 59412
+185707,2026-11-28T11:57:21Z,mail01,accepted,l.lopez,192.0.2.115,Accepted password for l.lopez from 192.0.2.115 port 57383 ssh2
+185765,2026-11-28T11:59:36Z,web02,accepted,d.nunez,192.0.2.9,Accepted publickey for d.nunez from 192.0.2.9 port 40546 ssh2
+185823,2026-11-28T12:02:38Z,mail01,accepted,s.berg,203.0.113.165,Accepted password for s.berg from 203.0.113.165 port 50012 ssh2
+185881,2026-11-28T12:05:27Z,vpn01,failed,r.nunez,192.0.2.23,Failed password for r.nunez from 192.0.2.23 port 42705 ssh2
+185881,2026-11-28T12:05:27Z,vpn01,failed,r.nunez,192.0.2.23,Failed password for r.nunez from 192.0.2.23 port 42705 ssh2
+185939,2026-11-28T12:08:08Z,web01,accepted,r.khan,192.0.2.125,Accepted password for r.khan from 192.0.2.125 port 41621 ssh2
+185997,2026-11-28T12:10:56Z,web01,accepted,s.iyer,203.0.113.31,Accepted publickey for s.iyer from 203.0.113.31 port 46386 ssh2
+186055,2026-11-28T12:14:15Z,web01,accepted,p.okafor,203.0.113.141,Accepted password for p.okafor from 203.0.113.141 port 45200 ssh2
+186113,2026-11-28T12:17:42Z,web01,other,r.berg,203.0.113.108,Disconnected from user r.berg 203.0.113.108 port 56691
+186171,2026-11-28T12:20:02Z,db01,other,r.nunez,192.0.2.164,Disconnected from user r.nunez 192.0.2.164 port 50018
+186229,2026-11-28T12:23:34Z,web02,accepted,s.berg,203.0.113.86,Accepted password for s.berg from 203.0.113.86 port 58880 ssh2
+186287,2026-11-28T12:26:50Z,web01,other,p.khan,192.0.2.201,Disconnected from user p.khan 192.0.2.201 port 59829
+186345,2026-11-28T12:29:29Z,web03,accepted,a.silva,203.0.113.233,Accepted password for a.silva from 203.0.113.233 port 51365 ssh2
+186403,2026-11-28T12:32:17Z,vpn01,failed,m.tanaka,198.51.100.118,Failed password for m.tanaka from 198.51.100.118 port 57210 ssh2
+186461,2026-11-28T12:35:17Z,vpn01,accepted,k.lopez,198.51.100.56,Accepted publickey for k.lopez from 198.51.100.56 port 58433 ssh2
+186519,2026-11-28T12:38:13Z,web02,accepted,t.berg,192.0.2.169,Accepted password for t.berg from 192.0.2.169 port 53498 ssh2
+186577,2026-11-28T12:41:45Z,web02,accepted,j.silva,192.0.2.92,Accepted publickey for j.silva from 192.0.2.92 port 41530 ssh2
+186635,2026-11-28T12:44:33Z,web03,accepted,d.lopez,203.0.113.67,Accepted publickey for d.lopez from 203.0.113.67 port 52691 ssh2
+186693,2026-11-28T12:47:33Z,mail01,other,p.berg,192.0.2.122,Disconnected from user p.berg 192.0.2.122 port 47482
+186751,2026-11-28T12:50:00Z,web02,failed,r.nunez,203.0.113.245,Failed password for r.nunez from 203.0.113.245 port 44327 ssh2
+186809,2026-11-28T12:52:42Z,mail01,other,d.silva,203.0.113.163,Disconnected from user d.silva 203.0.113.163 port 56414
+186867,2026-11-28T12:55:36Z,db01,failed,l.lopez,198.51.100.237,Failed password for l.lopez from 198.51.100.237 port 51928 ssh2
+186925,2026-11-28T12:58:04Z,db01,accepted,a.silva,203.0.113.222,Accepted password for a.silva from 203.0.113.222 port 55271 ssh2
+186983,2026-11-28T13:00:42Z,web02,other,m.lopez,203.0.113.23,Disconnected from user m.lopez 203.0.113.23 port 47270
+187041,2026-11-28T13:03:54Z,web01,accepted,r.nunez,203.0.113.148,Accepted password for r.nunez from 203.0.113.148 port 45143 ssh2
+187099,2026-11-28T13:06:20Z,web01,other,p.okafor,203.0.113.110,Disconnected from user p.okafor 203.0.113.110 port 44352
+187157,2026-11-28T13:09:39Z,web01,other,a.silva,203.0.113.217,Disconnected from user a.silva 203.0.113.217 port 42409
+187215,2026-11-28T13:12:39Z,web01,other,a.nunez,203.0.113.71,Disconnected from user a.nunez 203.0.113.71 port 41688
+187273,2026-11-28T13:15:42Z,db01,accepted,s.lopez,198.51.100.33,Accepted password for s.lopez from 198.51.100.33 port 49618 ssh2
+187331,2026-11-28T13:18:18Z,vpn01,failed,p.khan,192.0.2.152,Failed password for p.khan from 192.0.2.152 port 57205 ssh2
+187389,2026-11-28T13:21:13Z,web02,other,a.khan,192.0.2.217,Disconnected from user a.khan 192.0.2.217 port 42896
+187447,2026-11-28T13:24:25Z,vpn01,other,a.nunez,203.0.113.22,Disconnected from user a.nunez 203.0.113.22 port 54132
+187505,2026-11-28T13:27:13Z,web02,accepted,k.lopez,192.0.2.127,Accepted publickey for k.lopez from 192.0.2.127 port 55281 ssh2
+187563,2026-11-28T13:29:43Z,mail01,failed,j.okafor,198.51.100.77,Failed password for j.okafor from 198.51.100.77 port 51857 ssh2
+187621,2026-11-28T13:32:27Z,mail01,accepted,j.okafor,198.51.100.186,Accepted publickey for j.okafor from 198.51.100.186 port 49250 ssh2
+187679,2026-11-28T13:35:15Z,web02,accepted,l.berg,198.51.100.136,Accepted publickey for l.berg from 198.51.100.136 port 51250 ssh2
+187737,2026-11-28T13:38:01Z,web02,accepted,p.lopez,192.0.2.150,Accepted publickey for p.lopez from 192.0.2.150 port 42119 ssh2
+187795,2026-11-28T13:40:51Z,web01,other,p.okafor,203.0.113.79,Disconnected from user p.okafor 203.0.113.79 port 51072
+187853,2026-11-28T13:43:39Z,db01,accepted,p.khan,203.0.113.134,Accepted password for p.khan from 203.0.113.134 port 59687 ssh2
+187911,2026-11-28T13:46:21Z,web02,accepted,p.okafor,198.51.100.66,Accepted password for p.okafor from 198.51.100.66 port 46040 ssh2
+187969,2026-11-28T13:50:08Z,web03,accepted,r.tanaka,203.0.113.6,Accepted publickey for r.tanaka from 203.0.113.6 port 54256 ssh2
+188027,2026-11-28T13:53:16Z,db01,accepted,l.lopez,192.0.2.202,Accepted password for l.lopez from 192.0.2.202 port 58761 ssh2
+188085,2026-11-28T13:55:51Z,web01,accepted,r.nunez,198.51.100.114,Accepted publickey for r.nunez from 198.51.100.114 port 46965 ssh2
+188143,2026-11-28T13:58:41Z,web03,accepted,k.iyer,203.0.113.203,Accepted password for k.iyer from 203.0.113.203 port 43889 ssh2
+188201,2026-11-28T14:01:14Z,vpn01,accepted,r.lopez,203.0.113.42,Accepted publickey for r.lopez from 203.0.113.42 port 50530 ssh2
+188259,2026-11-28T14:04:29Z,mail01,accepted,d.nunez,198.51.100.96,Accepted password for d.nunez from 198.51.100.96 port 56090 ssh2
+188317,2026-11-28T14:07:01Z,vpn01,failed,m.tanaka,203.0.113.152,Failed password for m.tanaka from 203.0.113.152 port 47427 ssh2
+188375,2026-11-28T14:10:07Z,web03,accepted,k.iyer,192.0.2.235,Accepted publickey for k.iyer from 192.0.2.235 port 54482 ssh2
+188384,2026-11-28T14:10:30,web02,accepted,d.berg,198.51.100.192,Accepted password for d.berg from 198.51.100.192 port 54525 ssh2
+188433,2026-11-28T14:13:13Z,web03,failed,l.berg,192.0.2.48,Failed password for l.berg from 192.0.2.48 port 56593 ssh2
+188491,2026-11-28T14:15:50Z,web01,other,t.berg,198.51.100.82,Disconnected from user t.berg 198.51.100.82 port 41231
+188549,2026-11-28T14:18:52Z,web02,accepted,a.nunez,198.51.100.66,Accepted publickey for a.nunez from 198.51.100.66 port 41239 ssh2
+188607,2026-11-28T14:21:37Z,mail01,failed,a.khan,198.51.100.44,Failed password for a.khan from 198.51.100.44 port 57607 ssh2
+188665,2026-11-28T14:24:29Z,web03,failed,l.berg,198.51.100.89,Failed password for l.berg from 198.51.100.89 port 59394 ssh2
+188723,2026-11-28T14:27:03Z,web01,accepted,s.khan,203.0.113.20,Accepted password for s.khan from 203.0.113.20 port 48368 ssh2
+188781,2026-11-28T14:30:12Z,web03,accepted,a.nunez,203.0.113.1,Accepted password for a.nunez from 203.0.113.1 port 52138 ssh2
+188839,2026-11-28T14:32:33Z,web03,other,p.berg,203.0.113.164,Disconnected from user p.berg 203.0.113.164 port 43240
+188897,2026-11-28T14:35:47Z,mail01,accepted,d.lopez,192.0.2.104,Accepted publickey for d.lopez from 192.0.2.104 port 54015 ssh2
+188955,2026-11-28T14:39:41Z,web01,accepted,j.silva,198.51.100.16,Accepted publickey for j.silva from 198.51.100.16 port 56539 ssh2
+189013,2026-11-28T14:42:50Z,web01,other,a.iyer,198.51.100.107,Disconnected from user a.iyer 198.51.100.107 port 49667
+189071,2026-11-28T14:45:29Z,web02,accepted,a.tanaka,203.0.113.67,Accepted password for a.tanaka from 203.0.113.67 port 53174 ssh2
+189129,2026-11-28T14:48:47Z,db01,accepted,j.silva,203.0.113.116,Accepted publickey for j.silva from 203.0.113.116 port 40255 ssh2
+189187,2026-11-28T14:51:51Z,db01,other,k.iyer,192.0.2.31,Disconnected from user k.iyer 192.0.2.31 port 48465
+189245,2026-11-28T14:54:48Z,vpn01,other,j.okafor,192.0.2.79,Disconnected from user j.okafor 192.0.2.79 port 48622
+189303,2026-11-28T14:57:15Z,web01,accepted,l.berg,192.0.2.11,Accepted publickey for l.berg from 192.0.2.11 port 50303 ssh2
+189361,2026-11-28T15:00:06Z,mail01,failed,r.tanaka,203.0.113.213,Failed password for r.tanaka from 203.0.113.213 port 53931 ssh2
+189419,2026-11-28T15:02:56Z,web03,other,d.nunez,198.51.100.20,Disconnected from user d.nunez 198.51.100.20 port 45793
+189477,2026-11-28T15:06:22Z,web03,failed,r.iyer,203.0.113.43,Failed password for r.iyer from 203.0.113.43 port 54542 ssh2
+189535,2026-11-28T15:08:52Z,web03,failed,p.khan,192.0.2.118,Failed password for p.khan from 192.0.2.118 port 58077 ssh2
+189593,2026-11-28T15:11:27Z,mail01,failed,j.lopez,203.0.113.196,Failed password for j.lopez from 203.0.113.196 port 54054 ssh2
+189651,2026-11-28T15:14:56Z,vpn01,failed,j.okafor,203.0.113.78,Failed password for j.okafor from 203.0.113.78 port 53022 ssh2
+189709,2026-11-28T15:18:00Z,mail01,accepted,d.silva,203.0.113.20,Accepted publickey for d.silva from 203.0.113.20 port 52056 ssh2
+189767,2026-11-28T15:21:01Z,web01,accepted,a.nunez,203.0.113.182,Accepted publickey for a.nunez from 203.0.113.182 port 52320 ssh2
+189825,2026-11-28T15:23:21Z,web02,failed,r.tanaka,198.51.100.83,Failed password for r.tanaka from 198.51.100.83 port 43804 ssh2
+189883,2026-11-28T15:26:33Z,web01,other,a.tanaka,192.0.2.136,Disconnected from user a.tanaka 192.0.2.136 port 55901
+189941,2026-11-28T15:29:36Z,web03,accepted,k.lopez,192.0.2.35,Accepted publickey for k.lopez from 192.0.2.35 port 48326 ssh2
+189999,2026-11-28T15:32:25Z,db01,accepted,s.lopez,203.0.113.36,Accepted publickey for s.lopez from 203.0.113.36 port 52773 ssh2
+190057,2026-11-28T15:35:31Z,mail01,failed,d.silva,192.0.2.111,Failed password for d.silva from 192.0.2.111 port 55975 ssh2
+190115,2026-11-28T15:38:30Z,web02,accepted,a.nunez,198.51.100.98,Accepted publickey for a.nunez from 198.51.100.98 port 42104 ssh2
+190173,2026-11-28T15:41:06Z,mail01,failed,ubuntu,203.0.113.68,Failed password for ubuntu from 203.0.113.68 port 40605 ssh2
+190231,2026-11-28T15:44:01Z,web01,failed,p.lopez,198.51.100.250,Failed password for p.lopez from 198.51.100.250 port 43034 ssh2
+190289,2026-11-28T15:47:17Z,web02,failed,p.berg,192.0.2.28,Failed password for p.berg from 192.0.2.28 port 54106 ssh2
+190347,2026-11-28T15:50:22Z,web03,accepted,r.berg,203.0.113.241,Accepted publickey for r.berg from 203.0.113.241 port 42018 ssh2
+190405,2026-11-28T15:52:51Z,vpn01,failed,k.lopez,203.0.113.215,Failed password for k.lopez from 203.0.113.215 port 48747 ssh2
+190463,2026-11-28T15:55:44Z,web02,accepted,s.iyer,198.51.100.245,Accepted password for s.iyer from 198.51.100.245 port 40975 ssh2
+190521,2026-11-28T15:58:22Z,web01,accepted,s.silva,198.51.100.203,Accepted publickey for s.silva from 198.51.100.203 port 40921 ssh2
+190579,2026-11-28T16:01:05Z,web03,other,s.silva,198.51.100.213,Disconnected from user s.silva 198.51.100.213 port 49664
+190637,2026-11-28T16:04:13Z,web02,failed,guest,198.51.100.164,Failed password for guest from 198.51.100.164 port 51015 ssh2
+190695,2026-11-28T16:06:55Z,web01,accepted,a.tanaka,192.0.2.244,Accepted password for a.tanaka from 192.0.2.244 port 55251 ssh2
+190753,2026-11-28T16:09:54Z,mail01,failed,t.silva,198.51.100.212,Failed password for t.silva from 198.51.100.212 port 41031 ssh2
+190811,2026-11-28T16:13:03Z,vpn01,other,k.iyer,203.0.113.112,Disconnected from user k.iyer 203.0.113.112 port 48650
+190869,2026-11-28T16:15:50Z,web01,other,r.berg,192.0.2.13,Disconnected from user r.berg 192.0.2.13 port 52875
+190927,2026-11-28T16:18:49Z,vpn01,failed,m.tanaka,192.0.2.33,Failed password for m.tanaka from 192.0.2.33 port 59108 ssh2
+190985,2026-11-28T16:21:48Z,web03,accepted,p.okafor,192.0.2.197,Accepted publickey for p.okafor from 192.0.2.197 port 49243 ssh2
+191043,2026-11-28T16:24:44Z,web01,failed,d.lopez,203.0.113.73,Failed password for d.lopez from 203.0.113.73 port 56655 ssh2
+191101,2026-11-28T16:27:45Z,web02,accepted,j.lopez,203.0.113.130,Accepted publickey for j.lopez from 203.0.113.130 port 48047 ssh2
+191159,2026-11-28T16:30:41Z,vpn01,other,r.tanaka,203.0.113.176,Disconnected from user r.tanaka 203.0.113.176 port 52606
+191217,2026-11-28T16:33:20Z,mail01,accepted,d.lopez,192.0.2.10,Accepted password for d.lopez from 192.0.2.10 port 58428 ssh2
+191275,2026-11-28T16:36:01Z,vpn01,other,a.nunez,203.0.113.152,Disconnected from user a.nunez 203.0.113.152 port 51298
+191333,2026-11-28T16:39:03Z,web01,accepted,p.khan,203.0.113.57,Accepted password for p.khan from 203.0.113.57 port 42829 ssh2
+191391,2026-11-28T16:42:26Z,web01,other,p.berg,198.51.100.136,Disconnected from user p.berg 198.51.100.136 port 45108
+191449,2026-11-28T16:45:12Z,web03,other,l.tanaka,198.51.100.19,Disconnected from user l.tanaka 198.51.100.19 port 50808
+191507,2026-11-28T16:48:34Z,mail01,failed,k.nunez,192.0.2.121,Failed password for k.nunez from 192.0.2.121 port 55757 ssh2
+191565,2026-11-28T16:50:57Z,web02,other,p.berg,203.0.113.134,Disconnected from user p.berg 203.0.113.134 port 44827
+191623,2026-11-28T16:53:33Z,web03,accepted,s.silva,203.0.113.89,Accepted publickey for s.silva from 203.0.113.89 port 47000 ssh2
+191681,2026-11-28T16:56:22Z,mail01,failed,k.berg,192.0.2.23,Failed password for k.berg from 192.0.2.23 port 54220 ssh2
+191739,2026-11-28T16:59:30Z,web01,failed,t.silva,203.0.113.64,Failed password for t.silva from 203.0.113.64 port 40893 ssh2
+191797,2026-11-28T17:02:19Z,web02,accepted,r.lopez,192.0.2.127,Accepted publickey for r.lopez from 192.0.2.127 port 59101 ssh2
+191855,2026-11-28T17:04:50Z,mail01,accepted,s.lopez,192.0.2.210,Accepted publickey for s.lopez from 192.0.2.210 port 47029 ssh2
+191913,2026-11-28T17:06:54Z,db01,other,k.lopez,198.51.100.60,Disconnected from user k.lopez 198.51.100.60 port 46299
+191971,2026-11-28T17:09:28Z,vpn01,other,r.khan,192.0.2.91,Disconnected from user r.khan 192.0.2.91 port 55828
+192029,2026-11-28T17:11:39Z,db01,other,d.lopez,203.0.113.164,Disconnected from user d.lopez 203.0.113.164 port 58251
+192087,2026-11-28T17:14:04Z,db01,other,r.berg,192.0.2.75,Disconnected from user r.berg 192.0.2.75 port 48668
+192145,2026-11-28T17:16:40Z,web03,other,j.silva,203.0.113.221,Disconnected from user j.silva 203.0.113.221 port 46357
+192203,2026-11-28T17:19:57Z,web03,failed,a.khan,203.0.113.181,Failed password for a.khan from 203.0.113.181 port 44528 ssh2
+192261,2026-11-28T17:22:58Z,web01,accepted,t.silva,203.0.113.87,Accepted publickey for t.silva from 203.0.113.87 port 43710 ssh2
+192319,2026-11-28T17:25:32Z,db01,failed,a.nunez,198.51.100.139,Failed password for a.nunez from 198.51.100.139 port 57016 ssh2
+192377,2026-11-28T17:28:06Z,db01,accepted,m.lopez,192.0.2.150,Accepted publickey for m.lopez from 192.0.2.150 port 40948 ssh2
+192386,2026-11-28T17:28:38Z,,failed,m.lopez,192.0.2.17,Failed password for m.lopez from 192.0.2.17 port 43326 ssh2
+192435,2026-11-28T17:31:23Z,mail01,accepted,d.silva,192.0.2.80,Accepted publickey for d.silva from 192.0.2.80 port 55054 ssh2
+192493,2026-11-28T17:34:14Z,mail01,other,a.khan,198.51.100.21,Disconnected from user a.khan 198.51.100.21 port 45518
+192551,2026-11-28T17:36:13Z,db01,accepted,j.silva,192.0.2.156,Accepted password for j.silva from 192.0.2.156 port 54202 ssh2
+192609,2026-11-28T17:39:19Z,db01,accepted,t.berg,198.51.100.164,Accepted publickey for t.berg from 198.51.100.164 port 44614 ssh2
+192667,2026-11-28T17:42:30Z,mail01,accepted,t.berg,192.0.2.241,Accepted password for t.berg from 192.0.2.241 port 54321 ssh2
+192725,2026-11-28T17:45:06Z,vpn01,other,a.tanaka,192.0.2.167,Disconnected from user a.tanaka 192.0.2.167 port 59293
+192783,2026-11-28T17:48:28Z,db01,accepted,a.khan,203.0.113.3,Accepted publickey for a.khan from 203.0.113.3 port 46954 ssh2
+192841,2026-11-28T17:51:15Z,vpn01,accepted,t.okafor,192.0.2.170,Accepted password for t.okafor from 192.0.2.170 port 48519 ssh2
+192899,2026-11-28T17:54:46Z,web02,failed,s.berg,192.0.2.186,Failed password for s.berg from 192.0.2.186 port 46896 ssh2
+192957,2026-11-28T17:58:02Z,vpn01,failed,j.lopez,198.51.100.144,Failed password for j.lopez from 198.51.100.144 port 57996 ssh2
+193015,2026-11-28T18:00:51Z,web03,accepted,r.khan,198.51.100.171,Accepted publickey for r.khan from 198.51.100.171 port 52774 ssh2
+193073,2026-11-28T18:03:47Z,web01,failed,p.okafor,198.51.100.5,Failed password for p.okafor from 198.51.100.5 port 52727 ssh2
+193131,2026-11-28T18:06:18Z,web01,accepted,t.silva,192.0.2.238,Accepted publickey for t.silva from 192.0.2.238 port 58446 ssh2
+193189,2026-11-28T18:10:19Z,web01,accepted,p.tanaka,203.0.113.127,Accepted password for p.tanaka from 203.0.113.127 port 50393 ssh2
+193247,2026-11-28T18:13:33Z,web02,accepted,l.tanaka,192.0.2.229,Accepted publickey for l.tanaka from 192.0.2.229 port 46675 ssh2
+193305,2026-11-28T18:17:09Z,web01,accepted,k.iyer,192.0.2.17,Accepted publickey for k.iyer from 192.0.2.17 port 42244 ssh2
+193363,2026-11-28T18:19:42Z,web02,accepted,p.khan,203.0.113.21,Accepted password for p.khan from 203.0.113.21 port 45801 ssh2
+193421,2026-11-28T18:22:46Z,mail01,accepted,j.lopez,192.0.2.149,Accepted publickey for j.lopez from 192.0.2.149 port 56901 ssh2
+193479,2026-11-28T18:25:26Z,web01,other,m.lopez,192.0.2.217,Disconnected from user m.lopez 192.0.2.217 port 50171
+193537,2026-11-28T18:28:56Z,web02,accepted,l.tanaka,203.0.113.93,Accepted publickey for l.tanaka from 203.0.113.93 port 50884 ssh2
+193595,2026-11-28T18:31:59Z,web03,accepted,a.tanaka,198.51.100.144,Accepted password for a.tanaka from 198.51.100.144 port 48428 ssh2
+193653,2026-11-28T18:35:13Z,db01,accepted,r.nunez,198.51.100.4,Accepted publickey for r.nunez from 198.51.100.4 port 56703 ssh2
+193711,2026-11-28T18:38:55Z,mail01,accepted,l.tanaka,203.0.113.108,Accepted publickey for l.tanaka from 203.0.113.108 port 57284 ssh2
+193769,2026-11-28T18:41:29Z,db01,other,t.okafor,198.51.100.185,Disconnected from user t.okafor 198.51.100.185 port 45465
+193827,2026-11-28T18:43:58Z,db01,other,p.tanaka,203.0.113.236,Disconnected from user p.tanaka 203.0.113.236 port 46125
+193885,2026-11-28T18:46:57Z,mail01,accepted,r.tanaka,192.0.2.114,Accepted publickey for r.tanaka from 192.0.2.114 port 59044 ssh2
+193943,2026-11-28T18:49:34Z,db01,accepted,a.nunez,192.0.2.216,Accepted password for a.nunez from 192.0.2.216 port 48089 ssh2
+194001,2026-11-28T18:53:07Z,web03,failed,r.tanaka,203.0.113.105,Failed password for r.tanaka from 203.0.113.105 port 50480 ssh2
+194059,2026-11-28T18:55:48Z,web01,failed,j.lopez,198.51.100.115,Failed password for j.lopez from 198.51.100.115 port 53451 ssh2
+194117,2026-11-28T18:58:23Z,web03,failed,m.tanaka,192.0.2.250,Failed password for m.tanaka from 192.0.2.250 port 49442 ssh2
+194175,2026-11-28T19:01:23Z,db01,failed,r.khan,203.0.113.180,Failed password for r.khan from 203.0.113.180 port 40587 ssh2
+194233,2026-11-28T19:04:28Z,db01,other,d.nunez,203.0.113.11,Disconnected from user d.nunez 203.0.113.11 port 56444
+194291,2026-11-28T19:07:01Z,web03,failed,a.tanaka,203.0.113.180,Failed password for a.tanaka from 203.0.113.180 port 57211 ssh2
+194349,2026-11-28T19:09:39Z,web01,other,k.nunez,203.0.113.220,Disconnected from user k.nunez 203.0.113.220 port 51250
+194407,2026-11-28T19:12:13Z,web01,accepted,a.iyer,192.0.2.60,Accepted publickey for a.iyer from 192.0.2.60 port 51403 ssh2
+194465,2026-11-28T19:15:01Z,mail01,failed,r.berg,203.0.113.224,Failed password for r.berg from 203.0.113.224 port 54335 ssh2
+194523,2026-11-28T19:17:54Z,web01,other,j.silva,203.0.113.92,Disconnected from user j.silva 203.0.113.92 port 42914
+194581,2026-11-28T19:21:18Z,web02,accepted,d.silva,198.51.100.162,Accepted password for d.silva from 198.51.100.162 port 50854 ssh2
+194639,2026-11-28T19:24:12Z,web03,accepted,s.silva,198.51.100.63,Accepted publickey for s.silva from 198.51.100.63 port 57226 ssh2
+194697,2026-11-28T19:26:55Z,web01,failed,k.iyer,198.51.100.185,Failed password for k.iyer from 198.51.100.185 port 55743 ssh2
+194755,2026-11-28T19:29:27Z,web02,failed,a.nunez,192.0.2.160,Failed password for a.nunez from 192.0.2.160 port 52936 ssh2
+194813,2026-11-28T19:33:05Z,web02,accepted,m.tanaka,203.0.113.169,Accepted publickey for m.tanaka from 203.0.113.169 port 54165 ssh2
+194871,2026-11-28T19:36:26Z,db01,failed,p.lopez,192.0.2.73,Failed password for p.lopez from 192.0.2.73 port 50704 ssh2
+194929,2026-11-28T19:39:34Z,db01,other,d.lopez,203.0.113.56,Disconnected from user d.lopez 203.0.113.56 port 41413
+194987,2026-11-28T19:42:47Z,web03,accepted,l.lopez,203.0.113.71,Accepted password for l.lopez from 203.0.113.71 port 59586 ssh2
+195045,2026-11-28T19:45:21Z,web01,other,s.silva,192.0.2.22,Disconnected from user s.silva 192.0.2.22 port 56275
+195103,2026-11-28T19:49:10Z,db01,accepted,d.berg,198.51.100.180,Accepted publickey for d.berg from 198.51.100.180 port 54149 ssh2
+195161,2026-11-28T19:52:22Z,vpn01,accepted,a.silva,203.0.113.76,Accepted password for a.silva from 203.0.113.76 port 59830 ssh2
+195219,2026-11-28T19:55:40Z,web01,accepted,l.tanaka,192.0.2.130,Accepted publickey for l.tanaka from 192.0.2.130 port 50009 ssh2
+195277,2026-11-28T19:57:53Z,web03,other,l.berg,198.51.100.144,Disconnected from user l.berg 198.51.100.144 port 52198
+195335,2026-11-28T20:00:33Z,db01,failed,d.silva,203.0.113.191,Failed password for d.silva from 203.0.113.191 port 52778 ssh2
+195388,2026-11-28T20:03:26Z,web01,error,k.berg,203.0.113.78,Disconnected from user k.berg 203.0.113.78 port 50074
+195393,2026-11-28T20:03:39Z,mail01,other,d.lopez,203.0.113.103,Disconnected from user d.lopez 203.0.113.103 port 48885
+195451,2026-11-28T20:06:45Z,db01,accepted,r.khan,203.0.113.40,Accepted publickey for r.khan from 203.0.113.40 port 54228 ssh2
+195509,2026-11-28T20:09:14Z,mail01,accepted,k.berg,192.0.2.237,Accepted publickey for k.berg from 192.0.2.237 port 43071 ssh2
+195567,2026-11-28T20:12:43Z,web02,accepted,j.okafor,198.51.100.137,Accepted publickey for j.okafor from 198.51.100.137 port 42481 ssh2
+195625,2026-11-28T20:15:11Z,web01,other,a.nunez,192.0.2.199,Disconnected from user a.nunez 192.0.2.199 port 44269
+195683,2026-11-28T20:18:28Z,web02,accepted,s.iyer,192.0.2.53,Accepted password for s.iyer from 192.0.2.53 port 56723 ssh2
+195741,2026-11-28T20:21:32Z,web01,accepted,s.khan,203.0.113.192,Accepted password for s.khan from 203.0.113.192 port 50450 ssh2
+195799,2026-11-28T20:24:11Z,db01,accepted,s.silva,203.0.113.221,Accepted password for s.silva from 203.0.113.221 port 57108 ssh2
+195857,2026-11-28T20:27:13Z,web03,accepted,p.berg,198.51.100.109,Accepted publickey for p.berg from 198.51.100.109 port 46305 ssh2
+195915,2026-11-28T20:29:47Z,vpn01,accepted,t.okafor,192.0.2.243,Accepted publickey for t.okafor from 192.0.2.243 port 56805 ssh2
+195973,2026-11-28T20:32:52Z,web02,other,t.okafor,192.0.2.60,Disconnected from user t.okafor 192.0.2.60 port 46804
+196031,2026-11-28T20:35:09Z,web01,other,m.tanaka,192.0.2.248,Disconnected from user m.tanaka 192.0.2.248 port 58026
+196089,2026-11-28T20:37:45Z,web01,accepted,k.nunez,192.0.2.28,Accepted password for k.nunez from 192.0.2.28 port 49239 ssh2
+196147,2026-11-28T20:41:31Z,vpn01,other,k.berg,198.51.100.163,Disconnected from user k.berg 198.51.100.163 port 52932
+196205,2026-11-28T20:44:43Z,vpn01,other,m.lopez,192.0.2.112,Disconnected from user m.lopez 192.0.2.112 port 46557
+196263,2026-11-28T20:48:16Z,mail01,accepted,a.khan,203.0.113.129,Accepted publickey for a.khan from 203.0.113.129 port 59975 ssh2
+196321,2026-11-28T20:51:30Z,web03,other,s.khan,198.51.100.116,Disconnected from user s.khan 198.51.100.116 port 46240
+196379,2026-11-28T20:55:24Z,vpn01,accepted,m.lopez,192.0.2.184,Accepted password for m.lopez from 192.0.2.184 port 48153 ssh2
+196437,2026-11-28T20:58:43Z,db01,accepted,d.nunez,198.51.100.139,Accepted password for d.nunez from 198.51.100.139 port 43804 ssh2
+196495,2026-11-28T21:02:22Z,web03,failed,p.tanaka,192.0.2.234,Failed password for p.tanaka from 192.0.2.234 port 58926 ssh2
+196553,2026-11-28T21:05:50Z,web02,accepted,r.nunez,198.51.100.254,Accepted publickey for r.nunez from 198.51.100.254 port 50846 ssh2
+196611,2026-11-28T21:08:36Z,web02,failed,k.lopez,198.51.100.129,Failed password for k.lopez from 198.51.100.129 port 50511 ssh2
+196669,2026-11-28T21:11:31Z,web01,accepted,r.tanaka,203.0.113.191,Accepted publickey for r.tanaka from 203.0.113.191 port 43113 ssh2
+196727,2026-11-28T21:14:03Z,db01,accepted,d.silva,192.0.2.171,Accepted password for d.silva from 192.0.2.171 port 58910 ssh2
+196785,2026-11-28T21:16:32Z,mail01,accepted,j.silva,198.51.100.66,Accepted publickey for j.silva from 198.51.100.66 port 47135 ssh2
+196843,2026-11-28T21:19:17Z,mail01,accepted,t.okafor,203.0.113.14,Accepted password for t.okafor from 203.0.113.14 port 50820 ssh2
+196901,2026-11-28T21:22:20Z,web03,accepted,p.khan,192.0.2.145,Accepted publickey for p.khan from 192.0.2.145 port 44783 ssh2
+196959,2026-11-28T21:25:04Z,web03,failed,j.silva,203.0.113.106,Failed password for j.silva from 203.0.113.106 port 57819 ssh2
+197017,2026-11-28T21:28:31Z,web01,accepted,a.silva,192.0.2.105,Accepted publickey for a.silva from 192.0.2.105 port 45315 ssh2
+197075,2026-11-28T21:31:37Z,web01,failed,s.berg,203.0.113.153,Failed password for s.berg from 203.0.113.153 port 54905 ssh2
+197133,2026-11-28T21:34:40Z,web02,accepted,p.okafor,198.51.100.102,Accepted publickey for p.okafor from 198.51.100.102 port 59905 ssh2
+197191,2026-11-28T21:37:40Z,mail01,other,a.tanaka,203.0.113.21,Disconnected from user a.tanaka 203.0.113.21 port 43759
+197249,2026-11-28T21:41:12Z,web02,accepted,p.khan,192.0.2.240,Accepted publickey for p.khan from 192.0.2.240 port 58484 ssh2
+197307,2026-11-28T21:44:34Z,web01,failed,r.iyer,192.0.2.186,Failed password for r.iyer from 192.0.2.186 port 57677 ssh2
+197365,2026-11-28T21:47:28Z,web01,accepted,m.lopez,203.0.113.75,Accepted publickey for m.lopez from 203.0.113.75 port 50122 ssh2
+197423,2026-11-28T21:51:07Z,web01,failed,p.lopez,198.51.100.215,Failed password for p.lopez from 198.51.100.215 port 42482 ssh2
+197481,2026-11-28T21:53:51Z,mail01,failed,m.tanaka,203.0.113.196,Failed password for m.tanaka from 203.0.113.196 port 54604 ssh2
+197539,2026-11-28T21:56:40Z,mail01,failed,j.lopez,198.51.100.153,Failed password for j.lopez from 198.51.100.153 port 44358 ssh2
+197597,2026-11-28T21:59:45Z,vpn01,accepted,d.nunez,192.0.2.218,Accepted publickey for d.nunez from 192.0.2.218 port 47722 ssh2
+197655,2026-11-28T22:02:32Z,db01,other,d.nunez,192.0.2.63,Disconnected from user d.nunez 192.0.2.63 port 55740
+197713,2026-11-28T22:05:12Z,web03,accepted,a.tanaka,192.0.2.197,Accepted publickey for a.tanaka from 192.0.2.197 port 46578 ssh2
+197771,2026-11-28T22:07:58Z,web01,other,a.khan,198.51.100.88,Disconnected from user a.khan 198.51.100.88 port 42391
+197829,2026-11-28T22:10:26Z,web03,other,p.tanaka,192.0.2.186,Disconnected from user p.tanaka 192.0.2.186 port 54134
+197887,2026-11-28T22:13:06Z,db01,failed,p.okafor,203.0.113.205,Failed password for p.okafor from 203.0.113.205 port 51417 ssh2
+197945,2026-11-28T22:15:48Z,web01,failed,r.nunez,203.0.113.46,Failed password for r.nunez from 203.0.113.46 port 45535 ssh2
+198003,2026-11-28T22:19:14Z,web03,failed,r.khan,192.0.2.84,Failed password for r.khan from 192.0.2.84 port 45638 ssh2
+198061,2026-11-28T22:22:22Z,db01,accepted,k.berg,203.0.113.39,Accepted publickey for k.berg from 203.0.113.39 port 52210 ssh2
+198119,2026-11-28T22:24:36Z,web01,failed,l.berg,203.0.113.103,Failed password for l.berg from 203.0.113.103 port 40530 ssh2
+198177,2026-11-28T22:27:21Z,web01,accepted,p.okafor,198.51.100.100,Accepted publickey for p.okafor from 198.51.100.100 port 52361 ssh2
+198235,2026-11-28T22:30:08Z,db01,accepted,j.okafor,198.51.100.93,Accepted publickey for j.okafor from 198.51.100.93 port 51269 ssh2
+198293,2026-11-28T22:33:05Z,web03,other,m.tanaka,192.0.2.224,Disconnected from user m.tanaka 192.0.2.224 port 48453
+198351,2026-11-28T22:36:00Z,vpn01,accepted,j.silva,198.51.100.112,Accepted password for j.silva from 198.51.100.112 port 55356 ssh2
+198409,2026-11-28T22:38:46Z,web02,other,j.okafor,203.0.113.177,Disconnected from user j.okafor 203.0.113.177 port 48111
+198467,2026-11-28T22:42:07Z,mail01,accepted,s.silva,198.51.100.136,Accepted publickey for s.silva from 198.51.100.136 port 46169 ssh2
+198525,2026-11-28T22:44:54Z,mail01,accepted,k.berg,203.0.113.208,Accepted publickey for k.berg from 203.0.113.208 port 53923 ssh2
+198583,2026-11-28T22:47:41Z,web01,failed,j.lopez,192.0.2.173,Failed password for j.lopez from 192.0.2.173 port 55994 ssh2
+198641,2026-11-28T22:50:09Z,vpn01,failed,p.tanaka,198.51.100.72,Failed password for p.tanaka from 198.51.100.72 port 43387 ssh2
+198699,2026-11-28T22:53:09Z,mail01,failed,r.tanaka,203.0.113.252,Failed password for r.tanaka from 203.0.113.252 port 58530 ssh2
+198757,2026-11-28T22:55:53Z,vpn01,accepted,j.lopez,192.0.2.145,Accepted publickey for j.lopez from 192.0.2.145 port 51814 ssh2
+198815,2026-11-28T22:58:50Z,db01,other,l.berg,198.51.100.192,Disconnected from user l.berg 198.51.100.192 port 48198
+198873,2026-11-28T23:01:15Z,web01,failed,guest,198.51.100.135,Failed password for guest from 198.51.100.135 port 52126 ssh2
+198931,2026-11-28T23:04:01Z,vpn01,accepted,a.tanaka,198.51.100.244,Accepted publickey for a.tanaka from 198.51.100.244 port 51933 ssh2
+198989,2026-11-28T23:07:35Z,web01,failed,p.tanaka,192.0.2.208,Failed password for p.tanaka from 192.0.2.208 port 51055 ssh2
+199047,2026-11-28T23:10:36Z,vpn01,accepted,a.iyer,203.0.113.217,Accepted publickey for a.iyer from 203.0.113.217 port 42853 ssh2
+199105,2026-11-28T23:13:06Z,mail01,accepted,r.khan,203.0.113.51,Accepted password for r.khan from 203.0.113.51 port 51211 ssh2
+199163,2026-11-28T23:16:03Z,web02,accepted,r.lopez,192.0.2.70,Accepted publickey for r.lopez from 192.0.2.70 port 43960 ssh2
+199221,2026-11-28T23:19:14Z,db01,failed,a.tanaka,203.0.113.214,Failed password for a.tanaka from 203.0.113.214 port 55484 ssh2
+199279,2026-11-28T23:22:14Z,web01,accepted,p.tanaka,192.0.2.80,Accepted password for p.tanaka from 192.0.2.80 port 45170 ssh2
+199337,2026-11-28T23:25:03Z,web03,accepted,a.khan,192.0.2.21,Accepted password for a.khan from 192.0.2.21 port 53344 ssh2
+199395,2026-11-28T23:28:27Z,vpn01,failed,a.silva,192.0.2.75,Failed password for a.silva from 192.0.2.75 port 58618 ssh2
+199453,2026-11-28T23:32:14Z,mail01,failed,p.khan,198.51.100.230,Failed password for p.khan from 198.51.100.230 port 51897 ssh2
+199511,2026-11-28T23:35:02Z,web03,failed,p.berg,198.51.100.136,Failed password for p.berg from 198.51.100.136 port 46462 ssh2
+199569,2026-11-28T23:38:18Z,db01,accepted,j.okafor,198.51.100.207,Accepted publickey for j.okafor from 198.51.100.207 port 44252 ssh2
+199627,2026-11-28T23:41:16Z,web03,accepted,d.silva,192.0.2.240,Accepted publickey for d.silva from 192.0.2.240 port 46577 ssh2
+199685,2026-11-28T23:44:22Z,web01,failed,k.berg,192.0.2.22,Failed password for k.berg from 192.0.2.22 port 55497 ssh2
+199743,2026-11-28T23:46:39Z,vpn01,failed,s.iyer,203.0.113.230,Failed password for s.iyer from 203.0.113.230 port 52927 ssh2
+171355,2026-11-27T23:58:37Z,vpn01,accepted,k.lopez,192.0.2.64,Accepted publickey for k.lopez from 192.0.2.64 port 50969 ssh2
+171377,2026-11-27T23:59:52Z,web02,accepted,r.iyer,198.51.100.111,Accepted publickey for r.iyer from 198.51.100.111 port 49082 ssh2

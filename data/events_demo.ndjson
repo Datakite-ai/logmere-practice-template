@@ -1,0 +1,20 @@
+{"index": {"_id": "1"}}
+{"ts": "2026-11-28T09:58:12Z", "host": "web02", "kind": "failed", "user_name": "m.lopez", "source": "198.51.100.23", "message": "Failed password for m.lopez from 198.51.100.23 port 40211 ssh2"}
+{"index": {"_id": "2"}}
+{"ts": "2026-11-28T09:58:20Z", "host": "web02", "kind": "failed", "user_name": "m.lopez", "source": "198.51.100.23", "message": "Failed password for m.lopez from 198.51.100.23 port 40215 ssh2"}
+{"index": {"_id": "3"}}
+{"ts": "2026-11-28T09:58:31Z", "host": "web02", "kind": "accepted", "user_name": "m.lopez", "source": "198.51.100.23", "message": "Accepted password for m.lopez from 198.51.100.23 port 40219 ssh2"}
+{"index": {"_id": "4"}}
+{"ts": "2026-11-28T09:59:02Z", "host": "web01", "kind": "accepted", "user_name": "a.khan", "source": "192.0.2.44", "message": "Accepted publickey for a.khan from 192.0.2.44 port 50110 ssh2"}
+{"index": {"_id": "5"}}
+{"ts": "2026-11-28T09:59:40Z", "host": "web01", "kind": "failed", "user_name": "a.khan", "source": "192.0.2.44", "message": "Failed password for a.khan from 192.0.2.44 port 50120 ssh2"}
+{"index": {"_id": "6"}}
+{"ts": "2026-11-28T10:00:05Z", "host": "db01", "kind": "accepted", "user_name": "t.berg", "source": "203.0.113.60", "message": "Accepted publickey for t.berg from 203.0.113.60 port 46002 ssh2"}
+{"index": {"_id": "7"}}
+{"ts": "2026-11-28T10:00:47Z", "host": "vpn01", "kind": "failed", "user_name": "l.silva", "source": "198.51.100.90", "message": "Failed password for l.silva from 198.51.100.90 port 47731 ssh2"}
+{"index": {"_id": "8"}}
+{"ts": "2026-11-28T10:01:15Z", "host": "vpn01", "kind": "accepted", "user_name": "l.silva", "source": "198.51.100.90", "message": "Accepted password for l.silva from 198.51.100.90 port 47740 ssh2"}
+{"index": {"_id": "9"}}
+{"ts": "2026-11-28T10:02:33Z", "host": "web02", "kind": "other", "user_name": "m.lopez", "source": "198.51.100.23", "message": "Disconnected from user m.lopez 198.51.100.23 port 40219"}
+{"index": {"_id": "10"}}
+{"ts": "2026-11-28T10:03:09Z", "host": "mail01", "kind": "failed", "user_name": "m.lopez", "source": "192.0.2.150", "message": "Failed password for m.lopez from 192.0.2.150 port 41877 ssh2"}

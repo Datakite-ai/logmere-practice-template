@@ -1,0 +1,52 @@
+# Review bot: leaves one review comment on your first pull request, so you can practise answering
+# review with a new commit. It comments only once, on the first pull request you open in this repo.
+name: Review bot
+
+on:
+  pull_request:
+    types: [opened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event.pull_request.user.type != 'Bot' && github.event.pull_request.head.ref != 'tidy/summarize'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment on the first changed line
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          humans="$(gh api "repos/$REPO/pulls?state=all&per_page=100" --jq '[.[] | select(.user.type != "Bot")] | length')"
+          if [ "$humans" -gt 1 ]; then
+            echo "Not your first pull request in this repo, so no comment."
+            exit 0
+          fi
+          gh api "repos/$REPO/pulls/$PR/files?per_page=100" > files.json
+          python3 - <<'PY' > target.txt
+          import json, re
+          for f in json.load(open("files.json")):
+              line = None
+              for row in (f.get("patch") or "").splitlines():
+                  m = re.match(r"@@ -\d+(?:,\d+)? \+(\d+)", row)
+                  if m:
+                      line = int(m.group(1)); continue
+                  if line is None:
+                      continue
+                  if row.startswith("+"):
+                      print(f["filename"]); print(line); raise SystemExit
+                  if not row.startswith(("-", "\\")):
+                      line += 1
+          PY
+          if [ ! -s target.txt ]; then echo "No added line to comment on."; exit 0; fi
+          path="$(sed -n 1p target.txt)"; line="$(sed -n 2p target.txt)"
+          gh api "repos/$REPO/pulls/$PR/comments" -f body="Please add a short comment that explains this change." \
+            -f commit_id="$HEAD_SHA" -f path="$path" -F line="$line" -f side=RIGHT > /dev/null \
+            || { echo "::warning::Could not leave the review comment."; exit 0; }
+          echo "Commented on $path line $line."

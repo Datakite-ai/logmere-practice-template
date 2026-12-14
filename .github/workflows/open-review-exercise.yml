@@ -1,0 +1,102 @@
+# Open the review exercise: makes the pull request "Tidy up summarize" for the code review exercise.
+# Start it by hand: Actions tab, "Open the review exercise", Run workflow. Running it again resets the
+# pull request's branch to a fresh copy of the change.
+#
+# It needs one setting, once per repo: Settings > Actions > General > Workflow permissions >
+# tick "Allow GitHub Actions to create and approve pull requests", then Save.
+name: Open the review exercise
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  statuses: write
+
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.push.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Make the branch tidy/summarize with the teammate's change
+        id: push
+        run: |
+          set -euo pipefail
+          git config user.name "Sam Teammate"
+          git config user.email "sam@example.com"
+          git switch -C tidy/summarize origin/main
+          if ! git apply --3way .github/review-exercise/exercise-pr.patch || git diff --cached --quiet; then
+            echo "::error::The practice change does not fit your main any more. Was the pull request Tidy up summarize merged, or was summarize() changed on main? Ask whoever runs your course."
+            exit 1
+          fi
+          # A fixed date keeps the commit the same each time the workflow runs.
+          export GIT_AUTHOR_DATE="2026-11-29T10:00:00Z" GIT_COMMITTER_DATE="2026-11-29T10:00:00Z"
+          git commit -am "Tidy up summarize"
+          git push --force origin tidy/summarize
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Open the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          open="$(gh pr list --head tidy/summarize --state open --json number --jq 'length')"
+          if [ "$open" != "0" ]; then
+            echo "The pull request is already open; its branch now holds a fresh copy of the change."
+            exit 0
+          fi
+          if ! gh pr create --base main --head tidy/summarize --title "Tidy up summarize" \
+               --body-file .github/review-exercise/description.md 2> err.txt; then
+            cat err.txt
+            if ! grep -qi "not permitted to create" err.txt; then
+              echo "::error::Could not open the pull request (see the lines above). The branch tidy/summarize is pushed: you can open the pull request yourself from it, with the title Tidy up summarize."
+              exit 1
+            fi
+            echo "::error::GitHub refused to let this workflow open a pull request. In your repo, open Settings > Actions > General, tick 'Allow GitHub Actions to create and approve pull requests' under Workflow permissions, Save, and run this workflow again. If the box is grey, your organization has switched this off: open the pull request yourself from the branch tidy/summarize, with the title Tidy up summarize."
+            exit 1
+          fi
+
+  # A pull request opened by a workflow does not start other workflows, so its CI checks are run here
+  # and reported on the pull request as CI / lint and CI / tests.
+  checks:
+    needs: open
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        check: [lint, tests]
+    steps:
+      - name: Show the check as running on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/statuses/${{ needs.open.outputs.sha }}" \
+            -f state=pending -f context="CI / ${{ matrix.check }}" -f description="${{ matrix.check }} (running)" \
+            -f target_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > /dev/null
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.open.outputs.sha }}
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install tools
+        run: python -m pip install --upgrade pip && python -m pip install --group dev
+      - name: Run the check
+        id: run
+        continue-on-error: true
+        run: |
+          if [ "${{ matrix.check }}" = "lint" ]; then ruff check; else python -m pytest; fi
+      - name: Report it on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STATE: ${{ steps.run.outcome == 'success' && 'success' || 'failure' }}
+        run: |
+          gh api "repos/${{ github.repository }}/statuses/${{ needs.open.outputs.sha }}" \
+            -f state="$STATE" -f context="CI / ${{ matrix.check }}" \
+            -f description="${{ matrix.check }} ($STATE)" \
+            -f target_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > /dev/null

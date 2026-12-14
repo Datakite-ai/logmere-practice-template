@@ -1,0 +1,14 @@
+2026-11-28T10:00:00Z web01 sshd[4182]: Failed password for j.smith from 203.0.113.7 port 51022 ssh2
+2026-11-28T10:00:14Z web01 sshd[4182]: Failed password for j.smith from 203.0.113.7 port 51024 ssh2
+2026-11-28T10:00:31Z web01 sshd[4185]: Failed password for j.smith from 203.0.113.7 port 51031 ssh2
+2026-11-28T10:00:40Z web02 sshd[3310]: Accepted publickey for a.khan from 192.0.2.44 port 50110 ssh2
+2026-11-28T10:00:47Z web01 sshd[4185]: Failed password for j.smith from 203.0.113.7 port 51040 ssh2
+2026-11-28T10:01:02Z web01 sshd[4188]: Failed password for j.smith from 203.0.113.7 port 51047 ssh2
+2026-11-28T10:01:19Z web01 sshd[4188]: Failed password for j.smith from 203.0.113.7 port 51055 ssh2
+2026-11-28T10:02:05Z web02 sshd[3317]: Failed password for m.lopez from 198.51.100.23 port 40211 ssh2
+2026-11-28T10:02:09Z web02 sshd[3317]: Failed password for m.lopez from 198.51.100.23 port 40215 ssh2
+2026-11-28T10:02:30Z web02 sshd[3317]: Accepted password for m.lopez from 198.51.100.23 port 40219 ssh2
+2026-11-28T10:03:12Z web01 sshd[4190]: Connection closed by 192.0.2.44 port 50112 [preauth]
+2026-11-28T10:04:48Z web02 sshd[3321]: Failed password for a.khan from 192.0.2.44 port 50120 ssh2
+2026-11-28T10:05:03Z web02 sshd[3321]: Accepted password for a.khan from 192.0.2.44 port 50124 ssh2
+2026-11-28T10:06:30Z web01 sshd[4193]: Disconnected from user a.khan 192.0.2.44 port 50124

@@ -1,0 +1,20 @@
+{"index": {"_id": "1"}}
+{"ts": "2026-11-27T14:05:10Z", "host": "web03", "kind": "accepted", "user_name": "s.iyer", "source": "192.0.2.61", "message": "Accepted publickey for s.iyer from 192.0.2.61 port 50311 ssh2"}
+{"index": {"_id": "2"}}
+{"ts": "2026-11-27T14:05:44Z", "host": "web03", "kind": "failed", "user_name": "s.iyer", "source": "192.0.2.61", "message": "Failed password for s.iyer from 192.0.2.61 port 50318 ssh2"}
+{"index": {"_id": "3"}}
+{"ts": "2026-11-27T14:06:02Z", "host": "web03", "kind": "accepted", "user_name": "s.iyer", "source": "192.0.2.61", "message": "Accepted password for s.iyer from 192.0.2.61 port 50320 ssh2"}
+{"index": {"_id": "4"}}
+{"ts": "2026-11-27T14:07:19Z", "host": "db01", "kind": "failed", "user_name": "p.okafor", "source": "203.0.113.88", "message": "Failed password for p.okafor from 203.0.113.88 port 44120 ssh2"}
+{"index": {"_id": "5"}}
+{"ts": "2026-11-27T14:07:25Z", "host": "db01", "kind": "failed", "user_name": "p.okafor", "source": "203.0.113.88", "message": "Failed password for p.okafor from 203.0.113.88 port 44126 ssh2"}
+{"index": {"_id": "6"}}
+{"ts": "2026-11-27T14:08:51Z", "host": "db01", "kind": "accepted", "user_name": "p.okafor", "source": "203.0.113.88", "message": "Accepted publickey for p.okafor from 203.0.113.88 port 44130 ssh2"}
+{"index": {"_id": "7"}}
+{"ts": "2026-11-27T14:10:03Z", "host": "mail01", "kind": "accepted", "user_name": "d.tanaka", "source": "198.51.100.140", "message": "Accepted publickey for d.tanaka from 198.51.100.140 port 52004 ssh2"}
+{"index": {"_id": "8"}}
+{"ts": "2026-11-27T14:11:30Z", "host": "vpn01", "kind": "failed", "user_name": "guest", "source": "198.51.100.201", "message": "Failed password for guest from 198.51.100.201 port 39915 ssh2"}
+{"index": {"_id": "9"}}
+{"ts": "2026-11-27T14:12:12Z", "host": "vpn01", "kind": "failed", "user_name": "guest", "source": "198.51.100.201", "message": "Failed password for guest from 198.51.100.201 port 39922 ssh2"}
+{"index": {"_id": "10"}}
+{"ts": "2026-11-27T14:13:40Z", "host": "web03", "kind": "other", "user_name": "s.iyer", "source": "192.0.2.61", "message": "Disconnected from user s.iyer 192.0.2.61 port 50320"}
